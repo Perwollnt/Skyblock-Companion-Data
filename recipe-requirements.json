@@ -6452,7 +6452,7 @@
         "minimumLevel" : 4,
         "type" : "slayer"
       } ],
-      "sources" : [ "https://api.hypixel.net/v2/resources/skyblock/items", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/e977208e7318e543d7eac071a7214884c2519a0f" ]
+      "sources" : [ "https://api.hypixel.net/v2/resources/skyblock/items", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/9a1ab3def4cd466835dc9aede4c66a71e29d9e08" ]
     },
     "craft/TARANTULA_LEGGINGS" : {
       "requirements" : [ {
@@ -6461,7 +6461,7 @@
         "minimumLevel" : 4,
         "type" : "slayer"
       } ],
-      "sources" : [ "https://api.hypixel.net/v2/resources/skyblock/items", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/437b09c936e8bce034c7a684c828ed722a8692dc" ]
+      "sources" : [ "https://api.hypixel.net/v2/resources/skyblock/items", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/01b9c14d49d207128b943ec4163a7f1c9111ea47" ]
     },
     "craft/TARANTULA_RING" : {
       "requirements" : [ {

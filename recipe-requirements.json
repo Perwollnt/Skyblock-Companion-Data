@@ -792,7 +792,7 @@
         "minimumLevel" : 6,
         "type" : "slayer"
       } ],
-      "sources" : [ "https://api.hypixel.net/v2/resources/skyblock/items", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/b8e3c9da5de678c967ede970d59b017b82eb512a", "https://hypixelskyblock.minecraft.wiki/?title=Armor_of_the_Pack" ]
+      "sources" : [ "https://api.hypixel.net/v2/resources/skyblock/items", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/b8e3c9da5de678c967ede970d59b017b82eb512a" ]
     },
     "craft/BOUQUET_OF_LIES" : {
       "gate" : "none",
@@ -1081,7 +1081,7 @@
         "minimumLevel" : 6,
         "type" : "slayer"
       } ],
-      "sources" : [ "https://api.hypixel.net/v2/resources/skyblock/items", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/feeaa8b2ec52e131696b5d96ffd7c71c4a0f62bd", "https://hypixelskyblock.minecraft.wiki/?title=Armor_of_the_Pack" ]
+      "sources" : [ "https://api.hypixel.net/v2/resources/skyblock/items", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/feeaa8b2ec52e131696b5d96ffd7c71c4a0f62bd" ]
     },
     "craft/CHICKEN_HEAD" : {
       "requirements" : [ {
@@ -5469,7 +5469,7 @@
         "minimumLevel" : 6,
         "type" : "slayer"
       } ],
-      "sources" : [ "https://api.hypixel.net/v2/resources/skyblock/items", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/813ff0120390d3d851c1108b16b2b8c5595e72b5", "https://hypixelskyblock.minecraft.wiki/?title=Armor_of_the_Pack" ]
+      "sources" : [ "https://api.hypixel.net/v2/resources/skyblock/items", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/813ff0120390d3d851c1108b16b2b8c5595e72b5" ]
     },
     "craft/LESSER_ORB_OF_HEALING" : {
       "gate" : "none",

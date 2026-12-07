@@ -2354,7 +2354,7 @@
         "minimumTier" : 4,
         "type" : "collection"
       } ],
-      "sources" : [ "https://api.hypixel.net/v2/resources/skyblock/collections", "https://api.hypixel.net/v2/resources/skyblock/items", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/431cbc0447a4af41796551b13ca9ebcad80bbeda" ]
+      "sources" : [ "https://api.hypixel.net/v2/resources/skyblock/collections", "https://api.hypixel.net/v2/resources/skyblock/items", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/048246135a24dedbe450ac9b10fa693e9380d681" ]
     },
     "craft/ENCHANTED_INK_SACK" : {
       "requirements" : [ {

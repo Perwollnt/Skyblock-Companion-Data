@@ -3222,7 +3222,7 @@
         "minimumTier" : 7,
         "type" : "collection"
       } ],
-      "sources" : [ "https://api.hypixel.net/v2/resources/skyblock/collections", "https://api.hypixel.net/v2/resources/skyblock/items", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/e1e1dcfc717f334cbadb4d688c5d85ee1f887619" ]
+      "sources" : [ "https://api.hypixel.net/v2/resources/skyblock/collections", "https://api.hypixel.net/v2/resources/skyblock/items", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/1f7803adee2c552dcb8df42f84e239bea1d89644" ]
     },
     "craft/END_BIOME_STICK" : {
       "requirements" : [ {
@@ -4194,7 +4194,7 @@
         "minimumTier" : 3,
         "type" : "collection"
       } ],
-      "sources" : [ "https://api.hypixel.net/v2/resources/skyblock/collections", "https://api.hypixel.net/v2/resources/skyblock/items", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/21af0ee3f080e14ba5009d8fee7fef8383daaf58" ]
+      "sources" : [ "https://api.hypixel.net/v2/resources/skyblock/collections", "https://api.hypixel.net/v2/resources/skyblock/items", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/374832bacba2124a16f3c5bcf659b0306ebc2fd6" ]
     },
     "craft/FORAGING_2_PORTAL" : {
       "requirements" : [ {
@@ -7161,7 +7161,7 @@
         "minimumTier" : 9,
         "type" : "collection"
       } ],
-      "sources" : [ "https://api.hypixel.net/v2/resources/skyblock/collections", "https://api.hypixel.net/v2/resources/skyblock/items", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/a21849b5b7c3fed4e5e9cd5bf9e758e38ae97331" ]
+      "sources" : [ "https://api.hypixel.net/v2/resources/skyblock/collections", "https://api.hypixel.net/v2/resources/skyblock/items", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/92f5b64a4f697759416d039739c45c3cd57a729d" ]
     },
     "craft/PISTON_BASE" : {
       "gate" : "none",

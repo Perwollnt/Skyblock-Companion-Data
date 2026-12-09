@@ -247,7 +247,7 @@
         "minimumTier" : 6,
         "type" : "collection"
       } ],
-      "sources" : [ "https://api.hypixel.net/v2/resources/skyblock/collections", "https://api.hypixel.net/v2/resources/skyblock/items", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/ac580f7ba03c4583eb0219c72c8215cac16a822a" ]
+      "sources" : [ "https://api.hypixel.net/v2/resources/skyblock/collections", "https://api.hypixel.net/v2/resources/skyblock/items", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/1e46fb949828ddf4d43aee35590ca7e4c39b5350" ]
     },
     "craft/ANTI_BITE_SCARF" : {
       "requirements" : [ {
@@ -390,7 +390,7 @@
         "minimumTier" : 4,
         "type" : "collection"
       } ],
-      "sources" : [ "https://api.hypixel.net/v2/resources/skyblock/collections", "https://api.hypixel.net/v2/resources/skyblock/items", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/50da66b612bee9f8b6330e06d80a8c4f716d3434" ]
+      "sources" : [ "https://api.hypixel.net/v2/resources/skyblock/collections", "https://api.hypixel.net/v2/resources/skyblock/items", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/1d5bb23090ad8f45f33fa4535a177e8fe5cc5ab6" ]
     },
     "craft/AUTO_SMELTER" : {
       "requirements" : [ {
@@ -426,7 +426,7 @@
         "minimumTier" : 9,
         "type" : "collection"
       } ],
-      "sources" : [ "https://api.hypixel.net/v2/resources/skyblock/collections", "https://api.hypixel.net/v2/resources/skyblock/items", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/c68027a459a4ccf502c6b4757a25c72a6a0484fe" ]
+      "sources" : [ "https://api.hypixel.net/v2/resources/skyblock/collections", "https://api.hypixel.net/v2/resources/skyblock/items", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/d73f5d5ec6c07ed892ac18c979bece2a69eccabc" ]
     },
     "craft/BAIT_RING" : {
       "requirements" : [ {
@@ -444,7 +444,7 @@
         "minimumTier" : 6,
         "type" : "collection"
       } ],
-      "sources" : [ "https://api.hypixel.net/v2/resources/skyblock/collections", "https://api.hypixel.net/v2/resources/skyblock/items", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/6306c28b44a889e8cc130e567042e4360d9e78f5" ]
+      "sources" : [ "https://api.hypixel.net/v2/resources/skyblock/collections", "https://api.hypixel.net/v2/resources/skyblock/items", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/d472d620441a21e9566c8b6dd95cbadfd0daa7e9" ]
     },
     "craft/BARREL_OF_RICHES" : {
       "gate" : "none",
@@ -707,15 +707,6 @@
       "requirements" : [ ],
       "sources" : [ "https://hypixelskyblock.minecraft.wiki/?title=Blizzard_in_a_Bottle_Mixin", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/01f497d9fcd3948705431278a8160adad3739a99", "https://api.hypixel.net/v2/resources/skyblock/collections" ]
     },
-    "craft/BLOBFISH_HAT" : {
-      "requirements" : [ {
-        "description" : "Requires Lily Pad collection tier 2.",
-        "id" : "WATER_LILY",
-        "minimumTier" : 2,
-        "type" : "collection"
-      } ],
-      "sources" : [ "https://hypixelskyblock.minecraft.wiki/?title=Blobfish_Hat", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/7ab71338a5b3ed0f869ceb677bcbafd63863ab7c" ]
-    },
     "craft/BLOODBADGE" : {
       "requirements" : [ {
         "description" : "Requires Vampire Slayer level 3 (reward claimed).",
@@ -756,6 +747,15 @@
       "gate" : "none",
       "requirements" : [ ],
       "sources" : [ "https://hypixelskyblock.minecraft.wiki/?title=Blood_God_Sigil", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/9c349a5f7f6fbf9125eb0abbd418ea082390cbd4", "https://api.hypixel.net/v2/resources/skyblock/collections" ]
+    },
+    "craft/BLOOD_INJECTOR" : {
+      "requirements" : [ {
+        "description" : "Requires Wolf Slayer level 7 (reward claimed).",
+        "id" : "wolf",
+        "minimumLevel" : 7,
+        "type" : "slayer"
+      } ],
+      "sources" : [ "https://api.hypixel.net/v2/resources/skyblock/items", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/b7b79de56d12bf7ce4212f03979c4ac194d95475" ]
     },
     "craft/BLOOD_SOAKED_COINS" : {
       "gate" : "none",
@@ -821,6 +821,15 @@
       "requirements" : [ ],
       "sources" : [ "https://hypixelskyblock.minecraft.wiki/?title=Bookshelf", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/156b9cb4bdb1c6b5a42c4d220fbc45aa5d989d77", "https://api.hypixel.net/v2/resources/skyblock/collections" ]
     },
+    "craft/BOOTS_OF_THE_PACK" : {
+      "requirements" : [ {
+        "description" : "Requires Wolf Slayer level 3 (reward claimed).",
+        "id" : "wolf",
+        "minimumLevel" : 3,
+        "type" : "slayer"
+      } ],
+      "sources" : [ "https://api.hypixel.net/v2/resources/skyblock/items", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/dacb4a870427b40658bec21814550c29c002bff9", "https://hypixelskyblock.minecraft.wiki/?title=Armor_of_the_Pack" ]
+    },
     "craft/BOUQUET_OF_LIES" : {
       "gate" : "none",
       "requirements" : [ ],
@@ -838,7 +847,7 @@
         "minimumTier" : 4,
         "type" : "collection"
       } ],
-      "sources" : [ "https://api.hypixel.net/v2/resources/skyblock/collections", "https://api.hypixel.net/v2/resources/skyblock/items", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/0a8f686ce0d3278bc79465f2ad5f91dfe60e43a7" ]
+      "sources" : [ "https://api.hypixel.net/v2/resources/skyblock/collections", "https://api.hypixel.net/v2/resources/skyblock/items", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/2e7aa2b5fd9bcfe134596bc315303968b54a14ae" ]
     },
     "craft/BOX_OF_FISHING_BAIT_CARROT" : {
       "requirements" : [ {
@@ -847,7 +856,7 @@
         "minimumTier" : 4,
         "type" : "collection"
       } ],
-      "sources" : [ "https://api.hypixel.net/v2/resources/skyblock/collections", "https://api.hypixel.net/v2/resources/skyblock/items", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/adc28b35be0791306642cde9a8f0dd10595a4291" ]
+      "sources" : [ "https://api.hypixel.net/v2/resources/skyblock/collections", "https://api.hypixel.net/v2/resources/skyblock/items", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/5630004927cc4d0c5d4961ebdf118ae9cb121758" ]
     },
     "craft/BOX_OF_FISHING_BAIT_FISH" : {
       "requirements" : [ {
@@ -856,7 +865,7 @@
         "minimumTier" : 7,
         "type" : "collection"
       } ],
-      "sources" : [ "https://api.hypixel.net/v2/resources/skyblock/collections", "https://api.hypixel.net/v2/resources/skyblock/items", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/ec7735fc4a0fe87f999f6d399b8548e0676d7f3d" ]
+      "sources" : [ "https://api.hypixel.net/v2/resources/skyblock/collections", "https://api.hypixel.net/v2/resources/skyblock/items", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/714daa2817d1cbe59886bc70184d69281c8af789" ]
     },
     "craft/BOX_OF_FISHING_BAIT_ICE" : {
       "requirements" : [ {
@@ -865,7 +874,7 @@
         "minimumTier" : 4,
         "type" : "collection"
       } ],
-      "sources" : [ "https://api.hypixel.net/v2/resources/skyblock/collections", "https://api.hypixel.net/v2/resources/skyblock/items", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/8a5fd1d843158f2187761601708bce733d4aca5a" ]
+      "sources" : [ "https://api.hypixel.net/v2/resources/skyblock/collections", "https://api.hypixel.net/v2/resources/skyblock/items", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/db065ada7f24bbbb96ad2dff454315ea63f41321" ]
     },
     "craft/BOX_OF_FISHING_BAIT_SPOOKY" : {
       "requirements" : [ {
@@ -874,12 +883,12 @@
         "minimumTier" : 4,
         "type" : "collection"
       } ],
-      "sources" : [ "https://api.hypixel.net/v2/resources/skyblock/collections", "https://api.hypixel.net/v2/resources/skyblock/items", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/ccc2aafee5c86291ed2ca5a8681378e0633e672f" ]
+      "sources" : [ "https://api.hypixel.net/v2/resources/skyblock/collections", "https://api.hypixel.net/v2/resources/skyblock/items", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/b0cdc057855d101bdb98974becafc70431aa1e80" ]
     },
     "craft/BOX_OF_FISHING_BAIT_WHALE" : {
       "gate" : "none",
       "requirements" : [ ],
-      "sources" : [ "https://hypixelskyblock.minecraft.wiki/?title=Box_of_Whale_Bait", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/bcce68cd7a05afb10a982cbdc0d61ef9a3b7fc66", "https://api.hypixel.net/v2/resources/skyblock/collections" ]
+      "sources" : [ "https://hypixelskyblock.minecraft.wiki/?title=Box_of_Whale_Bait", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/49cdc90b5b765ec9e8a755b2baeeb4bf50ffe0de", "https://api.hypixel.net/v2/resources/skyblock/collections" ]
     },
     "craft/BOX_OF_SEEDS" : {
       "requirements" : [ {
@@ -1142,6 +1151,15 @@
       "requirements" : [ ],
       "sources" : [ "https://hypixelskyblock.minecraft.wiki/?title=Chest", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/5cc40dd08980ff5d154b6539e0fbad0902c5d48b", "https://api.hypixel.net/v2/resources/skyblock/collections" ]
     },
+    "craft/CHESTPLATE_OF_THE_PACK" : {
+      "requirements" : [ {
+        "description" : "Requires Wolf Slayer level 3 (reward claimed).",
+        "id" : "wolf",
+        "minimumLevel" : 3,
+        "type" : "slayer"
+      } ],
+      "sources" : [ "https://api.hypixel.net/v2/resources/skyblock/items", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/c13a0e9589b7b18a9d8a6d059f2b6161028a7acd", "https://hypixelskyblock.minecraft.wiki/?title=Armor_of_the_Pack" ]
+    },
     "craft/CHICKEN_HEAD" : {
       "requirements" : [ {
         "description" : "Requires Raw Chicken collection tier 3.",
@@ -1178,15 +1196,6 @@
         "type" : "collection"
       } ],
       "sources" : [ "https://api.hypixel.net/v2/resources/skyblock/collections", "https://api.hypixel.net/v2/resources/skyblock/items", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/1c8259e09433a6a00014061f26582f6f1d94ae98" ]
-    },
-    "craft/CLEAVER" : {
-      "requirements" : [ {
-        "description" : "Requires Gold Ingot collection tier 2.",
-        "id" : "GOLD_INGOT",
-        "minimumTier" : 2,
-        "type" : "collection"
-      } ],
-      "sources" : [ "https://hypixelskyblock.minecraft.wiki/?title=Cleaver", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/5188369bbe269165db166a4692887b5f91342764" ]
     },
     "craft/CLOWNFISH_CLOAK" : {
       "requirements" : [ {
@@ -1233,7 +1242,7 @@
         "minimumTier" : 5,
         "type" : "collection"
       } ],
-      "sources" : [ "https://api.hypixel.net/v2/resources/skyblock/collections", "https://api.hypixel.net/v2/resources/skyblock/items", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/692f413816a12fd57eed08321618fac1226013f2" ]
+      "sources" : [ "https://api.hypixel.net/v2/resources/skyblock/collections", "https://api.hypixel.net/v2/resources/skyblock/items", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/77b172ce3591113190b00cc28707728a59c16a3b" ]
     },
     "craft/COIN_TALISMAN" : {
       "requirements" : [ {
@@ -1330,32 +1339,32 @@
     "craft/COPPER_AXE" : {
       "gate" : "none",
       "requirements" : [ ],
-      "sources" : [ "https://hypixelskyblock.minecraft.wiki/?title=Copper_Axe", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/5477726269ee17dab425a0fa7b6fae27c1b2d497", "https://api.hypixel.net/v2/resources/skyblock/collections" ]
+      "sources" : [ "https://hypixelskyblock.minecraft.wiki/?title=Copper_Axe", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/ceb6475fa03223ff22adaa99799d68f2ced46818", "https://api.hypixel.net/v2/resources/skyblock/collections" ]
     },
     "craft/COPPER_BLOCK" : {
       "gate" : "none",
       "requirements" : [ ],
-      "sources" : [ "https://hypixelskyblock.minecraft.wiki/?title=Block_of_Copper", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/4f591102087456fda98b745dd8e2b3a0c2cbf2a8", "https://api.hypixel.net/v2/resources/skyblock/collections" ]
+      "sources" : [ "https://hypixelskyblock.minecraft.wiki/?title=Block_of_Copper", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/363f9bad03c17fef8ea8982ae5cc82ffe2fef434", "https://api.hypixel.net/v2/resources/skyblock/collections" ]
     },
     "craft/COPPER_HOE" : {
       "gate" : "none",
       "requirements" : [ ],
-      "sources" : [ "https://hypixelskyblock.minecraft.wiki/?title=Copper_Hoe", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/873915f02e8f916392e6e28d51671a02ff7cfdc9", "https://api.hypixel.net/v2/resources/skyblock/collections" ]
+      "sources" : [ "https://hypixelskyblock.minecraft.wiki/?title=Copper_Hoe", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/38fcf3ffb835a34dfff00fb04857ee721fd034e4", "https://api.hypixel.net/v2/resources/skyblock/collections" ]
     },
     "craft/COPPER_INGOT" : {
       "gate" : "none",
       "requirements" : [ ],
-      "sources" : [ "https://hypixelskyblock.minecraft.wiki/?title=Copper_Ingot", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/9dac062475da0aec2ba2d7a8258d4acc6ccbf272", "https://api.hypixel.net/v2/resources/skyblock/collections" ]
+      "sources" : [ "https://hypixelskyblock.minecraft.wiki/?title=Copper_Ingot", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/b04e9d2a51f1a9a9eef819fd3b2d5b5b5d4570e0", "https://api.hypixel.net/v2/resources/skyblock/collections" ]
     },
     "craft/COPPER_SPADE" : {
       "gate" : "none",
       "requirements" : [ ],
-      "sources" : [ "https://hypixelskyblock.minecraft.wiki/?title=Copper_Shovel", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/2eae619a386d524d743588ec5feb703a59086801", "https://api.hypixel.net/v2/resources/skyblock/collections" ]
+      "sources" : [ "https://hypixelskyblock.minecraft.wiki/?title=Copper_Shovel", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/2b10fc6e40fe4249aeb884d833ac92a035eb0866", "https://api.hypixel.net/v2/resources/skyblock/collections" ]
     },
     "craft/COPPER_SWORD" : {
       "gate" : "none",
       "requirements" : [ ],
-      "sources" : [ "https://hypixelskyblock.minecraft.wiki/?title=Copper_Sword", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/3f8aeed650b5717c974518392367bfb6e1799bed", "https://api.hypixel.net/v2/resources/skyblock/collections" ]
+      "sources" : [ "https://hypixelskyblock.minecraft.wiki/?title=Copper_Sword", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/afc9fb9f77c1316ec47bf5b6382c5477c7f459e2", "https://api.hypixel.net/v2/resources/skyblock/collections" ]
     },
     "craft/CORNUCOPIA_CRYSTAL" : {
       "gate" : "none",
@@ -1419,7 +1428,7 @@
         "minimumTier" : 6,
         "type" : "collection"
       } ],
-      "sources" : [ "https://api.hypixel.net/v2/resources/skyblock/collections", "https://api.hypixel.net/v2/resources/skyblock/items", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/64f5f9ec95313b2be7537bc9b8c7b5f9a37e426f" ]
+      "sources" : [ "https://api.hypixel.net/v2/resources/skyblock/collections", "https://api.hypixel.net/v2/resources/skyblock/items", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/3f08cafc5a42dfded66e661b45761aff6ff4c60b" ]
     },
     "craft/CRUXMOTION" : {
       "gate" : "none",
@@ -1671,7 +1680,7 @@
         "minimumTier" : 8,
         "type" : "collection"
       } ],
-      "sources" : [ "https://api.hypixel.net/v2/resources/skyblock/collections", "https://api.hypixel.net/v2/resources/skyblock/items", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/f83ec6c261f93806b599b21689fb3e93428e912e" ]
+      "sources" : [ "https://api.hypixel.net/v2/resources/skyblock/collections", "https://api.hypixel.net/v2/resources/skyblock/items", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/d62c12f05bff6d6e906f1b0a3fbc2696210ff083" ]
     },
     "craft/DIAMOND_HOE" : {
       "gate" : "none",
@@ -1826,7 +1835,7 @@
         "minimumLevel" : 5,
         "type" : "slayer"
       } ],
-      "sources" : [ "https://api.hypixel.net/v2/resources/skyblock/items", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/8d64c595fed653af61e78a5d2b7470587f79c0d8", "https://hypixelskyblock.minecraft.wiki/?title=Edible_Mace" ]
+      "sources" : [ "https://api.hypixel.net/v2/resources/skyblock/items", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/93f24d11ee5ac9e19c796e59c65dfc49d1e2f233", "https://hypixelskyblock.minecraft.wiki/?title=Edible_Mace" ]
     },
     "craft/EMERALD" : {
       "gate" : "none",
@@ -1881,7 +1890,7 @@
         "minimumTier" : 8,
         "type" : "collection"
       } ],
-      "sources" : [ "https://api.hypixel.net/v2/resources/skyblock/collections", "https://api.hypixel.net/v2/resources/skyblock/items", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/bac5508ba8ce3457e365c16a7146def34c54b469" ]
+      "sources" : [ "https://api.hypixel.net/v2/resources/skyblock/collections", "https://api.hypixel.net/v2/resources/skyblock/items", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/2d88234fd604e9648089e8db4939f532b3212f35" ]
     },
     "craft/EMERALD_BLOCK" : {
       "gate" : "none",
@@ -1904,7 +1913,7 @@
         "minimumTier" : 5,
         "type" : "collection"
       } ],
-      "sources" : [ "https://api.hypixel.net/v2/resources/skyblock/collections", "https://api.hypixel.net/v2/resources/skyblock/items", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/d17e9d71d2e2e0159fde330d9d26899cd45b30f1" ]
+      "sources" : [ "https://api.hypixel.net/v2/resources/skyblock/collections", "https://api.hypixel.net/v2/resources/skyblock/items", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/9cebe85d27e6f77fa85a29fa6fd1d672e163431d" ]
     },
     "craft/EMPEROR_ARTIFACT" : {
       "gate" : "none",
@@ -2150,7 +2159,7 @@
         "minimumTier" : 7,
         "type" : "collection"
       } ],
-      "sources" : [ "https://api.hypixel.net/v2/resources/skyblock/collections", "https://api.hypixel.net/v2/resources/skyblock/items", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/1ea02c97c7747b84e3d0f22a1e992011af459974" ]
+      "sources" : [ "https://api.hypixel.net/v2/resources/skyblock/collections", "https://api.hypixel.net/v2/resources/skyblock/items", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/30f49fe69b213388015f57cbd8d33c9309ce53b9" ]
     },
     "craft/ENCHANTED_COOKED_RABBIT" : {
       "requirements" : [ {
@@ -2195,7 +2204,7 @@
         "minimumTier" : 7,
         "type" : "collection"
       } ],
-      "sources" : [ "https://api.hypixel.net/v2/resources/skyblock/collections", "https://api.hypixel.net/v2/resources/skyblock/items", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/60eb785770ce193d350f81b37414fb0d86a474a2" ]
+      "sources" : [ "https://api.hypixel.net/v2/resources/skyblock/collections", "https://api.hypixel.net/v2/resources/skyblock/items", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/caf21192c97a57924fb25dd70defafefb99f31ff" ]
     },
     "craft/ENCHANTED_COPPER_INGOT" : {
       "requirements" : [ {
@@ -2204,7 +2213,7 @@
         "minimumTier" : 3,
         "type" : "collection"
       } ],
-      "sources" : [ "https://api.hypixel.net/v2/resources/skyblock/collections", "https://api.hypixel.net/v2/resources/skyblock/items", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/b42a0ff1c288d9b324cfc9584d3c940775ea4e9e" ]
+      "sources" : [ "https://api.hypixel.net/v2/resources/skyblock/collections", "https://api.hypixel.net/v2/resources/skyblock/items", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/ccf3a0b8eee99ff5735cb10162d3bfe1d2d46fef" ]
     },
     "craft/ENCHANTED_DANDELION" : {
       "gate" : "none",
@@ -2362,7 +2371,7 @@
         "minimumTier" : 7,
         "type" : "collection"
       } ],
-      "sources" : [ "https://api.hypixel.net/v2/resources/skyblock/collections", "https://api.hypixel.net/v2/resources/skyblock/items", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/4b4c0ccd65ee02242f541e679021eefbab16e7ec" ]
+      "sources" : [ "https://api.hypixel.net/v2/resources/skyblock/collections", "https://api.hypixel.net/v2/resources/skyblock/items", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/a4fa8f5af47cdb04540702b456ed7b581d975d26" ]
     },
     "craft/ENCHANTED_GLISTERING_MELON" : {
       "requirements" : [ {
@@ -2524,7 +2533,7 @@
         "minimumTier" : 7,
         "type" : "collection"
       } ],
-      "sources" : [ "https://api.hypixel.net/v2/resources/skyblock/collections", "https://api.hypixel.net/v2/resources/skyblock/items", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/b03cb58bb279e89118021330c6dbcb9aacd86c25" ]
+      "sources" : [ "https://api.hypixel.net/v2/resources/skyblock/collections", "https://api.hypixel.net/v2/resources/skyblock/items", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/6456518c90a07abaea8c7989157d420529e7d034" ]
     },
     "craft/ENCHANTED_INK_SACK" : {
       "requirements" : [ {
@@ -3222,7 +3231,7 @@
         "minimumTier" : 7,
         "type" : "collection"
       } ],
-      "sources" : [ "https://api.hypixel.net/v2/resources/skyblock/collections", "https://api.hypixel.net/v2/resources/skyblock/items", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/1f7803adee2c552dcb8df42f84e239bea1d89644" ]
+      "sources" : [ "https://api.hypixel.net/v2/resources/skyblock/collections", "https://api.hypixel.net/v2/resources/skyblock/items", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/4d3a716e39c98c721d55cc2a1d6748a7794354bb" ]
     },
     "craft/END_BIOME_STICK" : {
       "requirements" : [ {
@@ -3281,7 +3290,7 @@
         "minimumTier" : 9,
         "type" : "collection"
       } ],
-      "sources" : [ "https://api.hypixel.net/v2/resources/skyblock/collections", "https://api.hypixel.net/v2/resources/skyblock/items", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/8216b8821891c4222fab70d137ff3bef57f65fe4" ]
+      "sources" : [ "https://api.hypixel.net/v2/resources/skyblock/collections", "https://api.hypixel.net/v2/resources/skyblock/items", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/c6cb309f9d533a1b3c71896e8c78e5b76f792041" ]
     },
     "craft/ETERNAL_HOOF" : {
       "gate" : "none",
@@ -3304,7 +3313,7 @@
         "minimumLevel" : 8,
         "type" : "slayer"
       } ],
-      "sources" : [ "https://api.hypixel.net/v2/resources/skyblock/items", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/7e652fa90b0377eed3e015c35af0cebaa140db3a", "https://hypixelskyblock.minecraft.wiki/?title=Ethologist_Artifact" ]
+      "sources" : [ "https://api.hypixel.net/v2/resources/skyblock/items", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/434963ca4af54373f43aeefdb55d7ff8fb6f3012", "https://hypixelskyblock.minecraft.wiki/?title=Ethologist_Artifact" ]
     },
     "craft/EVERBURNING_FLAME" : {
       "requirements" : [ {
@@ -3349,7 +3358,7 @@
         "minimumTier" : 5,
         "type" : "collection"
       } ],
-      "sources" : [ "https://api.hypixel.net/v2/resources/skyblock/collections", "https://api.hypixel.net/v2/resources/skyblock/items", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/2e8b1af812da8b829e53d8165ace57e49f2fde51" ]
+      "sources" : [ "https://api.hypixel.net/v2/resources/skyblock/collections", "https://api.hypixel.net/v2/resources/skyblock/items", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/2f2f3883436e087f533244138542e9fa73842e6f" ]
     },
     "craft/EXPLOSIVE_BOW" : {
       "requirements" : [ {
@@ -3381,7 +3390,7 @@
         "minimumTier" : 7,
         "type" : "collection"
       } ],
-      "sources" : [ "https://api.hypixel.net/v2/resources/skyblock/collections", "https://api.hypixel.net/v2/resources/skyblock/items", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/8c6ed8f032b8acf581f54cdbe0f7d977bc16bbf3" ]
+      "sources" : [ "https://api.hypixel.net/v2/resources/skyblock/collections", "https://api.hypixel.net/v2/resources/skyblock/items", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/9fe7cec4e33257bc4f3834f71e2090ada4206b72" ]
     },
     "craft/EXP_BOTTLE" : {
       "requirements" : [ {
@@ -3857,17 +3866,17 @@
     "craft/FISH_AFFINITY_ARTIFACT" : {
       "gate" : "none",
       "requirements" : [ ],
-      "sources" : [ "https://hypixelskyblock.minecraft.wiki/?title=Fish_Affinity_Artifact", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/d560762921dd88868e3037c8f1fd96f61b2b73e0", "https://api.hypixel.net/v2/resources/skyblock/collections" ]
+      "sources" : [ "https://hypixelskyblock.minecraft.wiki/?title=Fish_Affinity_Artifact", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/52389ba97e67656070418df76a5f832cd4e12e15", "https://api.hypixel.net/v2/resources/skyblock/collections" ]
     },
     "craft/FISH_AFFINITY_RELIC" : {
       "gate" : "none",
       "requirements" : [ ],
-      "sources" : [ "https://hypixelskyblock.minecraft.wiki/?title=Fish_Affinity_Relic", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/68239e69428d7d8817d5051d08675a1c26a44f60", "https://api.hypixel.net/v2/resources/skyblock/collections" ]
+      "sources" : [ "https://hypixelskyblock.minecraft.wiki/?title=Fish_Affinity_Relic", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/4e295cab55c0930ca6adcad93d0d13874acf4fe9", "https://api.hypixel.net/v2/resources/skyblock/collections" ]
     },
     "craft/FISH_AFFINITY_RING" : {
       "gate" : "none",
       "requirements" : [ ],
-      "sources" : [ "https://hypixelskyblock.minecraft.wiki/?title=Fish_Affinity_Ring", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/b2a6d86fe36bc281ff33f7f4700df61b49ec06ce", "https://api.hypixel.net/v2/resources/skyblock/collections" ]
+      "sources" : [ "https://hypixelskyblock.minecraft.wiki/?title=Fish_Affinity_Ring", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/cc3d1294d0ae574d891efceaf9fef5a49c0556dd", "https://api.hypixel.net/v2/resources/skyblock/collections" ]
     },
     "craft/FISH_AFFINITY_TALISMAN" : {
       "gate" : "none",
@@ -4186,6 +4195,11 @@
         "type" : "slayer"
       } ],
       "sources" : [ "https://api.hypixel.net/v2/resources/skyblock/items", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/943093094567510d25088b81fc41054000aaf562", "https://hypixelskyblock.minecraft.wiki/?title=Flycatcher" ]
+    },
+    "craft/FOOLS_BLUEPRINT_SCRAP" : {
+      "gate" : "none",
+      "requirements" : [ ],
+      "sources" : [ "https://hypixelskyblock.minecraft.wiki/?title=Fool's_Blueprint_Scrap", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/152bed2203b71103227acea20e37faf88aa7a9b8", "https://api.hypixel.net/v2/resources/skyblock/collections" ]
     },
     "craft/FORAGING_1_PORTAL" : {
       "requirements" : [ {
@@ -4525,6 +4539,15 @@
       "requirements" : [ ],
       "sources" : [ "https://hypixelskyblock.minecraft.wiki/?title=Golden_Fleece", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/549a0b955bcb4307a1c17e65855da20ad03069a0", "https://api.hypixel.net/v2/resources/skyblock/collections" ]
     },
+    "craft/GOLDEN_TOOTH" : {
+      "requirements" : [ {
+        "description" : "Requires Wolf Slayer level 2 (reward claimed).",
+        "id" : "wolf",
+        "minimumLevel" : 2,
+        "type" : "slayer"
+      } ],
+      "sources" : [ "https://api.hypixel.net/v2/resources/skyblock/items", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/d8d27ce5b68ac89fbf2e03aa96f1c058e262c554", "https://hypixelskyblock.minecraft.wiki/?title=Golden_Tooth" ]
+    },
     "craft/GOLD_AXE" : {
       "gate" : "none",
       "requirements" : [ ],
@@ -4539,6 +4562,11 @@
       "gate" : "none",
       "requirements" : [ ],
       "sources" : [ "https://hypixelskyblock.minecraft.wiki/?title=Gold_Claws", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/7559561f2367b39b7d3002a8aada465d244c9406", "https://api.hypixel.net/v2/resources/skyblock/collections" ]
+    },
+    "craft/GOLD_GOLEM_PET_BLUEPRINT" : {
+      "gate" : "none",
+      "requirements" : [ ],
+      "sources" : [ "https://hypixelskyblock.minecraft.wiki/?title=Gold_Golem_Pet_Blueprint", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/9af41e9ee8fe3976d905547cf79e8798f7c59318", "https://api.hypixel.net/v2/resources/skyblock/collections" ]
     },
     "craft/GOLD_HOE" : {
       "gate" : "none",
@@ -4819,7 +4847,7 @@
         "minimumTier" : 4,
         "type" : "collection"
       } ],
-      "sources" : [ "https://api.hypixel.net/v2/resources/skyblock/collections", "https://api.hypixel.net/v2/resources/skyblock/items", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/b8af589f81621d0cb0909796af5c5b5f8e83eb49" ]
+      "sources" : [ "https://api.hypixel.net/v2/resources/skyblock/collections", "https://api.hypixel.net/v2/resources/skyblock/items", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/98d3bf846064da862b3c8edbd96ddd526099fa57" ]
     },
     "craft/HAY_BLOCK" : {
       "gate" : "none",
@@ -4975,6 +5003,15 @@
         "type" : "collection"
       } ],
       "sources" : [ "https://api.hypixel.net/v2/resources/skyblock/collections", "https://api.hypixel.net/v2/resources/skyblock/items", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/63111d0c09cd55a5a4dc4c33f86a734bdbb40e42" ]
+    },
+    "craft/HELMET_OF_THE_PACK" : {
+      "requirements" : [ {
+        "description" : "Requires Wolf Slayer level 3 (reward claimed).",
+        "id" : "wolf",
+        "minimumLevel" : 3,
+        "type" : "slayer"
+      } ],
+      "sources" : [ "https://api.hypixel.net/v2/resources/skyblock/items", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/ba64ab99ffa17f3ea0247478ee119cbf59801e01", "https://hypixelskyblock.minecraft.wiki/?title=Armor_of_the_Pack" ]
     },
     "craft/HEMOBOMB" : {
       "requirements" : [ {
@@ -5204,15 +5241,6 @@
       } ],
       "sources" : [ "https://api.hypixel.net/v2/resources/skyblock/collections", "https://api.hypixel.net/v2/resources/skyblock/items", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/2274f49b3042ff84427621fea920f4d29c2f600f" ]
     },
-    "craft/HUNTER_RING" : {
-      "requirements" : [ {
-        "description" : "Requires Wolf Slayer level 8 (reward claimed).",
-        "id" : "wolf",
-        "minimumLevel" : 8,
-        "type" : "slayer"
-      } ],
-      "sources" : [ "https://api.hypixel.net/v2/resources/skyblock/items", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/a8acbf931cec852100034e5be0520fd54e70869a", "https://hypixelskyblock.minecraft.wiki/?title=Hunter_Ring" ]
-    },
     "craft/HUNTER_TALISMAN" : {
       "requirements" : [ {
         "description" : "Requires Wolf Slayer level 7 (reward claimed).",
@@ -5220,7 +5248,7 @@
         "minimumLevel" : 7,
         "type" : "slayer"
       } ],
-      "sources" : [ "https://api.hypixel.net/v2/resources/skyblock/items", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/8d2dfeb1ed3dd8b1540b2c85d74b760af5f2f6f9", "https://hypixelskyblock.minecraft.wiki/?title=Hunter_Talisman" ]
+      "sources" : [ "https://api.hypixel.net/v2/resources/skyblock/items", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/f6adc36a87a7734025e072a63f1fadb057092f79", "https://hypixelskyblock.minecraft.wiki/?title=Hunter_Talisman" ]
     },
     "craft/HURRICANE_BOW" : {
       "requirements" : [ {
@@ -5766,6 +5794,15 @@
       } ],
       "sources" : [ "https://api.hypixel.net/v2/resources/skyblock/collections", "https://api.hypixel.net/v2/resources/skyblock/items", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/c0c9c44c01efeca182fc6636156a432b09a7e52e" ]
     },
+    "craft/LARGE_SLAYER_SACK" : {
+      "requirements" : [ {
+        "description" : "Requires Wolf Slayer level 2 (reward claimed).",
+        "id" : "wolf",
+        "minimumLevel" : 2,
+        "type" : "slayer"
+      } ],
+      "sources" : [ "https://api.hypixel.net/v2/resources/skyblock/items", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/d378e893cf89131831aa526f7428b405362f1a65", "https://hypixelskyblock.minecraft.wiki/?title=Slayer_Sack" ]
+    },
     "craft/LAUNCH_PAD" : {
       "requirements" : [ {
         "description" : "Requires Slimeball collection tier 7.",
@@ -5801,7 +5838,7 @@
         "minimumTier" : 6,
         "type" : "collection"
       } ],
-      "sources" : [ "https://api.hypixel.net/v2/resources/skyblock/collections", "https://api.hypixel.net/v2/resources/skyblock/items", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/37f7fe46963355c0b745f33f01b7a21893ea9417" ]
+      "sources" : [ "https://api.hypixel.net/v2/resources/skyblock/collections", "https://api.hypixel.net/v2/resources/skyblock/items", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/35f8a486b42dfd6ab8c6eaa37c1bed36c3556415" ]
     },
     "craft/LEAFLET_BOOTS" : {
       "requirements" : [ {
@@ -5886,6 +5923,15 @@
       } ],
       "sources" : [ "https://api.hypixel.net/v2/resources/skyblock/items", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/59d02fbd4bb074185e01878626dde0649d14c4f4", "https://hypixelskyblock.minecraft.wiki/?title=Leggings_of_the_Coven" ]
     },
+    "craft/LEGGINGS_OF_THE_PACK" : {
+      "requirements" : [ {
+        "description" : "Requires Wolf Slayer level 3 (reward claimed).",
+        "id" : "wolf",
+        "minimumLevel" : 3,
+        "type" : "slayer"
+      } ],
+      "sources" : [ "https://api.hypixel.net/v2/resources/skyblock/items", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/ae538326b5864f61a69ff168d843931bce10d84f", "https://hypixelskyblock.minecraft.wiki/?title=Armor_of_the_Pack" ]
+    },
     "craft/LESSER_ORB_OF_HEALING" : {
       "gate" : "none",
       "requirements" : [ ],
@@ -5912,7 +5958,7 @@
         "minimumTier" : 9,
         "type" : "collection"
       } ],
-      "sources" : [ "https://api.hypixel.net/v2/resources/skyblock/collections", "https://api.hypixel.net/v2/resources/skyblock/items", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/b776cc7d83df82de58a913ab2b3cd72f3f7393ac" ]
+      "sources" : [ "https://api.hypixel.net/v2/resources/skyblock/collections", "https://api.hypixel.net/v2/resources/skyblock/items", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/f64d1837d896a7c02d3f5e4cf266c502471b8c36" ]
     },
     "craft/LIVELY_SEPULTURE_CHESTPLATE" : {
       "requirements" : [ {
@@ -5930,7 +5976,7 @@
         "minimumTier" : 6,
         "type" : "collection"
       } ],
-      "sources" : [ "https://api.hypixel.net/v2/resources/skyblock/collections", "https://api.hypixel.net/v2/resources/skyblock/items", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/4809cac6507234d19b533668b5b7cc1751b4d098" ]
+      "sources" : [ "https://api.hypixel.net/v2/resources/skyblock/collections", "https://api.hypixel.net/v2/resources/skyblock/items", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/328e3119e0e03f07fcf49616ab265ef5a0af63b5" ]
     },
     "craft/LIVING_METAL_ANVIL" : {
       "requirements" : [ {
@@ -6247,7 +6293,7 @@
         "minimumLevel" : 5,
         "type" : "slayer"
       } ],
-      "sources" : [ "https://api.hypixel.net/v2/resources/skyblock/items", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/d7dd03cef7097fcfa0a3504d160526f9a43fdc57", "https://hypixelskyblock.minecraft.wiki/?title=Armor_of_the_Pack/Alpha" ]
+      "sources" : [ "https://api.hypixel.net/v2/resources/skyblock/items", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/782c71d6e8829a4d91ad1dcf54893074263ae70f", "https://hypixelskyblock.minecraft.wiki/?title=Armor_of_the_Pack" ]
     },
     "craft/MASTIFF_CHESTPLATE" : {
       "requirements" : [ {
@@ -6256,7 +6302,7 @@
         "minimumLevel" : 5,
         "type" : "slayer"
       } ],
-      "sources" : [ "https://api.hypixel.net/v2/resources/skyblock/items", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/d11533efd41254313d854b20a869573f68e0c02e", "https://hypixelskyblock.minecraft.wiki/?title=Armor_of_the_Pack/Alpha" ]
+      "sources" : [ "https://api.hypixel.net/v2/resources/skyblock/items", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/4764ffda1e3a240daa3e867bbc1b66fa0eb4761e", "https://hypixelskyblock.minecraft.wiki/?title=Armor_of_the_Pack" ]
     },
     "craft/MASTIFF_HELMET" : {
       "requirements" : [ {
@@ -6265,7 +6311,7 @@
         "minimumLevel" : 5,
         "type" : "slayer"
       } ],
-      "sources" : [ "https://api.hypixel.net/v2/resources/skyblock/items", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/7be310b14effa863a3dc285b3bcccf3aac5f7f74", "https://hypixelskyblock.minecraft.wiki/?title=Armor_of_the_Pack/Alpha" ]
+      "sources" : [ "https://api.hypixel.net/v2/resources/skyblock/items", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/de5051ecddb774ff32d8f897b45e9912dc78d265", "https://hypixelskyblock.minecraft.wiki/?title=Armor_of_the_Pack" ]
     },
     "craft/MASTIFF_LEGGINGS" : {
       "requirements" : [ {
@@ -6274,7 +6320,7 @@
         "minimumLevel" : 5,
         "type" : "slayer"
       } ],
-      "sources" : [ "https://api.hypixel.net/v2/resources/skyblock/items", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/46deccda53cc435d029390993f3706bc2cfb5f1e", "https://hypixelskyblock.minecraft.wiki/?title=Armor_of_the_Pack/Alpha" ]
+      "sources" : [ "https://api.hypixel.net/v2/resources/skyblock/items", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/c01096eadbc6292570b2e50e0edbc02ac11338ef", "https://hypixelskyblock.minecraft.wiki/?title=Armor_of_the_Pack" ]
     },
     "craft/MATCH_STICKS" : {
       "requirements" : [ {
@@ -6951,7 +6997,7 @@
         "minimumTier" : 3,
         "type" : "collection"
       } ],
-      "sources" : [ "https://api.hypixel.net/v2/resources/skyblock/collections", "https://api.hypixel.net/v2/resources/skyblock/items", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/a966fa44002aef52d9f99d899b62cfc2e74fc0d3" ]
+      "sources" : [ "https://api.hypixel.net/v2/resources/skyblock/collections", "https://api.hypixel.net/v2/resources/skyblock/items", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/85f7cc17b3a06e0d27579b1b1d153088c97d0ff1" ]
     },
     "craft/ORNATE_ZOMBIE_SWORD" : {
       "gate" : "none",
@@ -6970,7 +7016,7 @@
         "minimumTier" : 9,
         "type" : "collection"
       } ],
-      "sources" : [ "https://api.hypixel.net/v2/resources/skyblock/collections", "https://api.hypixel.net/v2/resources/skyblock/items", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/e19e18aafd04bb234b81aaf6f6f6158062254be5" ]
+      "sources" : [ "https://api.hypixel.net/v2/resources/skyblock/collections", "https://api.hypixel.net/v2/resources/skyblock/items", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/4e18adea5d337c448acb98b93606dadabedc53cb" ]
     },
     "craft/OXIDIZING_SUBSTANCE" : {
       "requirements" : [ {
@@ -6979,7 +7025,7 @@
         "minimumTier" : 5,
         "type" : "collection"
       } ],
-      "sources" : [ "https://api.hypixel.net/v2/resources/skyblock/collections", "https://api.hypixel.net/v2/resources/skyblock/items", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/09a18705c5a1769253a791769c76326775c4dc9a" ]
+      "sources" : [ "https://api.hypixel.net/v2/resources/skyblock/collections", "https://api.hypixel.net/v2/resources/skyblock/items", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/d1782672f0e5156c158ea9b3d9e89da0df01bef1" ]
     },
     "craft/PACKED_ICE" : {
       "requirements" : [ {
@@ -7173,15 +7219,6 @@
       "requirements" : [ ],
       "sources" : [ "https://hypixelskyblock.minecraft.wiki/?title=Sticky_Piston", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/e42afb92bf161c5563eeb491a7f877f65e2e0363", "https://api.hypixel.net/v2/resources/skyblock/collections" ]
     },
-    "craft/PLASMAFLUX_POWER_ORB" : {
-      "requirements" : [ {
-        "description" : "Requires Wolf Slayer level 7 (reward claimed).",
-        "id" : "wolf",
-        "minimumLevel" : 7,
-        "type" : "slayer"
-      } ],
-      "sources" : [ "https://api.hypixel.net/v2/resources/skyblock/items", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/c1c23ebd02e61fe206460b41d99d710570c9f901" ]
-    },
     "craft/PLASMA_BUCKET" : {
       "gate" : "none",
       "requirements" : [ ],
@@ -7203,7 +7240,7 @@
         "minimumTier" : 6,
         "type" : "collection"
       } ],
-      "sources" : [ "https://api.hypixel.net/v2/resources/skyblock/collections", "https://api.hypixel.net/v2/resources/skyblock/items", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/0d2192d4bf0eaa97c4751bbd5c7ff64462e49132" ]
+      "sources" : [ "https://api.hypixel.net/v2/resources/skyblock/collections", "https://api.hypixel.net/v2/resources/skyblock/items", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/fecf2cda51992a7addc22b99c2b41e4f51ac4fc0" ]
     },
     "craft/POCKET_SIZED_IGLOO" : {
       "gate" : "none",
@@ -7588,7 +7625,7 @@
         "minimumTier" : 7,
         "type" : "collection"
       } ],
-      "sources" : [ "https://api.hypixel.net/v2/resources/skyblock/collections", "https://api.hypixel.net/v2/resources/skyblock/items", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/69048ec61e1665e73da59318f87dde5d9cb54825" ]
+      "sources" : [ "https://api.hypixel.net/v2/resources/skyblock/collections", "https://api.hypixel.net/v2/resources/skyblock/items", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/b3f20a8554040dc249954b01914c16e935c6fc0c" ]
     },
     "craft/RAZOR_SHARP_SHARK_TOOTH_NECKLACE" : {
       "gate" : "none",
@@ -7694,7 +7731,7 @@
         "minimumTier" : 6,
         "type" : "collection"
       } ],
-      "sources" : [ "https://api.hypixel.net/v2/resources/skyblock/collections", "https://api.hypixel.net/v2/resources/skyblock/items", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/229b2d8952c25ac15122b58dcfda08ca65de7ac3" ]
+      "sources" : [ "https://api.hypixel.net/v2/resources/skyblock/collections", "https://api.hypixel.net/v2/resources/skyblock/items", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/94603012aea30d3ce46c676c465890284548a40e" ]
     },
     "craft/REDSTONE_TORCH_ON" : {
       "gate" : "none",
@@ -8186,7 +8223,7 @@
         "minimumLevel" : 3,
         "type" : "slayer"
       } ],
-      "sources" : [ "https://api.hypixel.net/v2/resources/skyblock/items", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/4506473c8c797903880409838cd307eb819b5f50", "https://hypixelskyblock.minecraft.wiki/?title=Shaman_Sword" ]
+      "sources" : [ "https://api.hypixel.net/v2/resources/skyblock/items", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/d59bcda1b4c168cfe8284bd1efde4fba2bec767e", "https://hypixelskyblock.minecraft.wiki/?title=Shaman_Sword" ]
     },
     "craft/SHARK_BAIT" : {
       "gate" : "none",
@@ -8375,6 +8412,15 @@
       } ],
       "sources" : [ "https://api.hypixel.net/v2/resources/skyblock/collections", "https://api.hypixel.net/v2/resources/skyblock/items", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/b4995b3ab3260236689a00e635b076bdcaf5b684" ]
     },
+    "craft/SLAYER_PROMOTION" : {
+      "requirements" : [ {
+        "description" : "Requires Wolf Slayer level 6 (reward claimed).",
+        "id" : "wolf",
+        "minimumLevel" : 6,
+        "type" : "slayer"
+      } ],
+      "sources" : [ "https://api.hypixel.net/v2/resources/skyblock/items", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/6a935c61c68ada52cb5749cc89fd46defb987ffd" ]
+    },
     "craft/SLIMERALD" : {
       "requirements" : [ {
         "description" : "Requires Emerald collection tier 4.",
@@ -8382,7 +8428,7 @@
         "minimumTier" : 4,
         "type" : "collection"
       } ],
-      "sources" : [ "https://api.hypixel.net/v2/resources/skyblock/collections", "https://api.hypixel.net/v2/resources/skyblock/items", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/58fdf2d5d0c357f8e78451a150e051a989d93a44" ]
+      "sources" : [ "https://api.hypixel.net/v2/resources/skyblock/collections", "https://api.hypixel.net/v2/resources/skyblock/items", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/506c7a3c5c6a11a3108ef3f2af06f22d61e82420" ]
     },
     "craft/SLIME_BALL" : {
       "gate" : "none",
@@ -8536,7 +8582,7 @@
         "minimumTier" : 1,
         "type" : "collection"
       } ],
-      "sources" : [ "https://api.hypixel.net/v2/resources/skyblock/collections", "https://api.hypixel.net/v2/resources/skyblock/items", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/6bbb7c5cc188022155b9ac1e279b36210cda1082" ]
+      "sources" : [ "https://api.hypixel.net/v2/resources/skyblock/collections", "https://api.hypixel.net/v2/resources/skyblock/items", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/6d0e182b68328689dd7ffbb1464d255ef94f4881" ]
     },
     "craft/SMOLDERING_CHAMBERS_TRAVEL_SCROLL" : {
       "requirements" : [ {
@@ -8661,7 +8707,7 @@
         "minimumTier" : 2,
         "type" : "collection"
       } ],
-      "sources" : [ "https://api.hypixel.net/v2/resources/skyblock/collections", "https://api.hypixel.net/v2/resources/skyblock/items", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/5055888ceab62f7a6d658825870e9c168ef222be" ]
+      "sources" : [ "https://api.hypixel.net/v2/resources/skyblock/collections", "https://api.hypixel.net/v2/resources/skyblock/items", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/dd91c868abb33d487fdbc4c8fd1b6305516ab2e3" ]
     },
     "craft/SPECKLED_CLOAK" : {
       "requirements" : [ {
@@ -8670,7 +8716,7 @@
         "minimumTier" : 2,
         "type" : "collection"
       } ],
-      "sources" : [ "https://api.hypixel.net/v2/resources/skyblock/collections", "https://api.hypixel.net/v2/resources/skyblock/items", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/dfa2e14fafa7537308af62dfa10fbd50a3574421" ]
+      "sources" : [ "https://api.hypixel.net/v2/resources/skyblock/collections", "https://api.hypixel.net/v2/resources/skyblock/items", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/94ab469deec4e5c31f876f2e05e9ec0a94421a7b" ]
     },
     "craft/SPECKLED_GAUNTLET" : {
       "requirements" : [ {
@@ -8679,7 +8725,7 @@
         "minimumTier" : 2,
         "type" : "collection"
       } ],
-      "sources" : [ "https://api.hypixel.net/v2/resources/skyblock/collections", "https://api.hypixel.net/v2/resources/skyblock/items", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/2b38d78531adfd5c1754036e626e28f5eec91058" ]
+      "sources" : [ "https://api.hypixel.net/v2/resources/skyblock/collections", "https://api.hypixel.net/v2/resources/skyblock/items", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/fca6546fb09b0fd64b8d019618ef0caf542c1aac" ]
     },
     "craft/SPECKLED_MELON" : {
       "gate" : "none",
@@ -8693,7 +8739,7 @@
         "minimumTier" : 2,
         "type" : "collection"
       } ],
-      "sources" : [ "https://api.hypixel.net/v2/resources/skyblock/collections", "https://api.hypixel.net/v2/resources/skyblock/items", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/df9108d9eb42d4b6c3b742fe02d278f11a22e3ee" ]
+      "sources" : [ "https://api.hypixel.net/v2/resources/skyblock/collections", "https://api.hypixel.net/v2/resources/skyblock/items", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/1d195a00726ed669c609fa186e71451aa181a2e7" ]
     },
     "craft/SPEEDSTER_BOOTS" : {
       "requirements" : [ {
@@ -8838,7 +8884,7 @@
         "minimumTier" : 6,
         "type" : "collection"
       } ],
-      "sources" : [ "https://api.hypixel.net/v2/resources/skyblock/collections", "https://api.hypixel.net/v2/resources/skyblock/items", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/6a958840eaee1cd2dba50eedf90b6b8fb440d521" ]
+      "sources" : [ "https://api.hypixel.net/v2/resources/skyblock/collections", "https://api.hypixel.net/v2/resources/skyblock/items", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/07a2cb8fe2a63ef90f7226911bb66644907aa3a1" ]
     },
     "craft/SPIKED_TALISMAN" : {
       "requirements" : [ {
@@ -8847,7 +8893,7 @@
         "minimumTier" : 4,
         "type" : "collection"
       } ],
-      "sources" : [ "https://api.hypixel.net/v2/resources/skyblock/collections", "https://api.hypixel.net/v2/resources/skyblock/items", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/ca279deeed0a5456ff70dddb2c205ea88dcbe8c1" ]
+      "sources" : [ "https://api.hypixel.net/v2/resources/skyblock/collections", "https://api.hypixel.net/v2/resources/skyblock/items", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/3652f2ab55d6c0e1c03ff848bfead1662a57a374" ]
     },
     "craft/SPONGE_BELT" : {
       "requirements" : [ {
@@ -9150,6 +9196,15 @@
       } ],
       "sources" : [ "https://api.hypixel.net/v2/resources/skyblock/collections", "https://api.hypixel.net/v2/resources/skyblock/items", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/bf6f588b8ac79bdce19ce9cacfd7910c8ed6b581" ]
     },
+    "craft/SVEN_GENERATOR_1" : {
+      "requirements" : [ {
+        "description" : "Requires Wolf Slayer level 4 (reward claimed).",
+        "id" : "wolf",
+        "minimumLevel" : 4,
+        "type" : "slayer"
+      } ],
+      "sources" : [ "https://api.hypixel.net/v2/resources/skyblock/items", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/d9662625c1a2633bd34581f01e8b9085414f7449" ]
+    },
     "craft/SWORD_OF_REVELATIONS" : {
       "gate" : "none",
       "requirements" : [ ],
@@ -9416,7 +9471,7 @@
         "minimumTier" : 6,
         "type" : "collection"
       } ],
-      "sources" : [ "https://api.hypixel.net/v2/resources/skyblock/collections", "https://api.hypixel.net/v2/resources/skyblock/items", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/667031b9a787490703d4b677531d9f35323d93b5" ]
+      "sources" : [ "https://api.hypixel.net/v2/resources/skyblock/collections", "https://api.hypixel.net/v2/resources/skyblock/items", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/04025f38f8facb11494fd57ac72cf9e4117a74a0" ]
     },
     "craft/TRAINING_DUMMY" : {
       "requirements" : [ {
@@ -9520,7 +9575,7 @@
         "minimumTier" : 5,
         "type" : "collection"
       } ],
-      "sources" : [ "https://api.hypixel.net/v2/resources/skyblock/collections", "https://api.hypixel.net/v2/resources/skyblock/items", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/70da339295ad9230adb6a8662f82adfa1f3dc854" ]
+      "sources" : [ "https://api.hypixel.net/v2/resources/skyblock/collections", "https://api.hypixel.net/v2/resources/skyblock/items", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/ee79144d1a119aa60066ec49f2504d9db0946469" ]
     },
     "craft/VACCINE_ARTIFACT" : {
       "gate" : "none",
@@ -9617,6 +9672,15 @@
         "type" : "collection"
       } ],
       "sources" : [ "https://api.hypixel.net/v2/resources/skyblock/collections", "https://api.hypixel.net/v2/resources/skyblock/items", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/c5b32897c214b2160c5602cbb49cf2126729d821" ]
+    },
+    "craft/VENGEFUL_MONARCH_GLOVES" : {
+      "requirements" : [ {
+        "description" : "Requires Wolf Slayer level 8 (reward claimed).",
+        "id" : "wolf",
+        "minimumLevel" : 8,
+        "type" : "slayer"
+      } ],
+      "sources" : [ "https://api.hypixel.net/v2/resources/skyblock/items", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/3dcf381e353a771b5736fe1ce8c56940726fb8ec" ]
     },
     "craft/VENOMS_TOUCH" : {
       "gate" : "none",
@@ -9785,7 +9849,7 @@
         "minimumTier" : 8,
         "type" : "collection"
       } ],
-      "sources" : [ "https://api.hypixel.net/v2/resources/skyblock/collections", "https://api.hypixel.net/v2/resources/skyblock/items", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/b9a7e98edcd5ab7ea344f6d224546c26ae79aa42" ]
+      "sources" : [ "https://api.hypixel.net/v2/resources/skyblock/collections", "https://api.hypixel.net/v2/resources/skyblock/items", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/d2d53bb15dbcf7903f2d4f6930e4183e244f174c" ]
     },
     "craft/WEATHER_NODE" : {
       "requirements" : [ {
@@ -9861,10 +9925,50 @@
       "requirements" : [ ],
       "sources" : [ "https://hypixelskyblock.minecraft.wiki/?title=Wizardman_Leggings", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/be4813830275fda2153833797f3260b01aa857e0", "https://api.hypixel.net/v2/resources/skyblock/collections" ]
     },
+    "craft/WOLFHOUND_BOOTS" : {
+      "requirements" : [ {
+        "description" : "Requires Wolf Slayer level 7 (reward claimed).",
+        "id" : "wolf",
+        "minimumLevel" : 7,
+        "type" : "slayer"
+      } ],
+      "sources" : [ "https://api.hypixel.net/v2/resources/skyblock/items", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/12feab83cea1c4321112ddd7266d49dcc42913f7" ]
+    },
+    "craft/WOLFHOUND_CHESTPLATE" : {
+      "requirements" : [ {
+        "description" : "Requires Wolf Slayer level 7 (reward claimed).",
+        "id" : "wolf",
+        "minimumLevel" : 7,
+        "type" : "slayer"
+      } ],
+      "sources" : [ "https://api.hypixel.net/v2/resources/skyblock/items", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/c1f2e45210e9e72f257875562f0e74ce240a9722" ]
+    },
+    "craft/WOLFHOUND_HELMET" : {
+      "requirements" : [ {
+        "description" : "Requires Wolf Slayer level 7 (reward claimed).",
+        "id" : "wolf",
+        "minimumLevel" : 7,
+        "type" : "slayer"
+      } ],
+      "sources" : [ "https://api.hypixel.net/v2/resources/skyblock/items", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/6be48e782f5470a4093ff835ccdc67699b99f00e" ]
+    },
+    "craft/WOLFHOUND_LEGGINGS" : {
+      "requirements" : [ {
+        "description" : "Requires Wolf Slayer level 7 (reward claimed).",
+        "id" : "wolf",
+        "minimumLevel" : 7,
+        "type" : "slayer"
+      } ],
+      "sources" : [ "https://api.hypixel.net/v2/resources/skyblock/items", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/5dadb07f35db0749fe8f80da2542583cdfa7037a" ]
+    },
     "craft/WOLF_REPELLENT" : {
-      "gate" : "none",
-      "requirements" : [ ],
-      "sources" : [ "https://hypixelskyblock.minecraft.wiki/?title=Wolf_Repellent", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/8e6c3d2d021049d8d92105ca30dec59021fce4de", "https://api.hypixel.net/v2/resources/skyblock/collections" ]
+      "requirements" : [ {
+        "description" : "Requires Wolf Slayer level 6 (reward claimed).",
+        "id" : "wolf",
+        "minimumLevel" : 6,
+        "type" : "slayer"
+      } ],
+      "sources" : [ "https://api.hypixel.net/v2/resources/skyblock/items", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/20f686ac36759d5208ec6b8167dd427f2f4dfa32" ]
     },
     "craft/WOLF_RING" : {
       "gate" : "none",
@@ -10027,5 +10131,5 @@
     }
   },
   "schemaVersion" : 1,
-  "unresolvedRewards" : [ "BLAZE_ROD:1 Blaze Minion Recipes", "BLAZE_ROD:6 [Lvl 1] Blaze Recipe", "BONE:1 Skeleton Minion Recipes", "BONE:3 [Lvl 1] Skeleton Recipe", "BOOTS_OF_THE_PACK: Conflicting Hypixel/NEU Slayer requirements", "CACTUS:1 Cactus Minion Recipes", "CACTUS:3 Resistance Potion Recipe", "CARROT_ITEM:1 Carrot Minion Recipes", "CHESTPLATE_OF_THE_PACK: Conflicting Hypixel/NEU Slayer requirements", "CHILI_PEPPER:3 Capsaicin Eyedrops Recipe", "CHILI_PEPPER:5 Enchanted Book (Cayenne IV) Recipe", "CHILI_PEPPER:8 Enchanted Book (Habanero Tactics IV) Recipe", "CHILI_PEPPER:9 Enchanted Book (Tabasco II) Recipe", "CLAY_BALL:1 Clay Minion Recipes", "COAL:1 Coal Minion Recipes", "COAL:5 [Lvl 1] Wither Skeleton Recipe", "COBBLESTONE:1 Cobblestone Minion Recipes", "COBBLESTONE:3 [Lvl 1] Silverfish Recipe", "COPPER_INGOT:1 Copper Minion Recipes", "DIAMOND:1 Diamond Minion Recipes", "DIAMOND:4 Diamond Scales Recipe", "DOUBLE_PLANT:2 Sunflower Minion Recipes", "EMERALD:1 Emerald Minion Recipes", "ENDER_PEARL:1 Enderman Minion Recipes", "ENDER_STONE:1 End Stone Minion Recipes", "ENDER_STONE:3 [Lvl 1] Endermite Recipe", "FEATHER:3 Archery Potion Recipe", "FIG_LOG:7 Sparrow Shard Recipe", "FINAL_DESTINATION_BOOTS: Conflicting NEU Slayer crafting/item requirements", "FINAL_DESTINATION_CHESTPLATE: Conflicting NEU Slayer crafting/item requirements", "FINAL_DESTINATION_HELMET: Conflicting NEU Slayer crafting/item requirements", "FINAL_DESTINATION_LEGGINGS: Conflicting NEU Slayer crafting/item requirements", "GEMSTONE_COLLECTION:10  Perfect Sapphire Gemstone Dwarven Forge Recipe", "GEMSTONE_COLLECTION:10  Perfect Onyx Gemstone Dwarven Forge Recipe", "GEMSTONE_COLLECTION:10  Perfect Amethyst Gemstone Dwarven Forge Recipe", "GEMSTONE_COLLECTION:10  Perfect Aquamarine Gemstone Dwarven Forge Recipe", "GEMSTONE_COLLECTION:10  Perfect Jasper Gemstone Dwarven Forge Recipe", "GEMSTONE_COLLECTION:10  Perfect Ruby Gemstone Dwarven Forge Recipe", "GEMSTONE_COLLECTION:10  Perfect Amber Gemstone Dwarven Forge Recipe", "GEMSTONE_COLLECTION:10  Perfect Topaz Gemstone Dwarven Forge Recipe", "GEMSTONE_COLLECTION:10  Perfect Opal Gemstone Dwarven Forge Recipe", "GEMSTONE_COLLECTION:10  Perfect Peridot Gemstone Dwarven Forge Recipe", "GEMSTONE_COLLECTION:10  Perfect Jade Gemstone Dwarven Forge Recipe", "GEMSTONE_COLLECTION:10  Perfect Citrine Gemstone Dwarven Forge Recipe", "GEMSTONE_COLLECTION:2  Flawed Sapphire Gemstone Recipe", "GEMSTONE_COLLECTION:2  Flawed Onyx Gemstone Recipe", "GEMSTONE_COLLECTION:2  Flawed Amethyst Gemstone Recipe", "GEMSTONE_COLLECTION:2  Flawed Aquamarine Gemstone Recipe", "GEMSTONE_COLLECTION:2  Flawed Jasper Gemstone Recipe", "GEMSTONE_COLLECTION:2  Flawed Ruby Gemstone Recipe", "GEMSTONE_COLLECTION:2  Flawed Amber Gemstone Recipe", "GEMSTONE_COLLECTION:2  Flawed Topaz Gemstone Recipe", "GEMSTONE_COLLECTION:2  Flawed Opal Gemstone Recipe", "GEMSTONE_COLLECTION:2  Flawed Peridot Gemstone Recipe", "GEMSTONE_COLLECTION:2  Flawed Jade Gemstone Recipe", "GEMSTONE_COLLECTION:2  Flawed Citrine Gemstone Recipe", "GEMSTONE_COLLECTION:5  Fine Sapphire Gemstone Recipe", "GEMSTONE_COLLECTION:5  Fine Onyx Gemstone Recipe", "GEMSTONE_COLLECTION:5  Fine Amethyst Gemstone Recipe", "GEMSTONE_COLLECTION:5  Fine Aquamarine Gemstone Recipe", "GEMSTONE_COLLECTION:5  Fine Jasper Gemstone Recipe", "GEMSTONE_COLLECTION:5  Fine Ruby Gemstone Recipe", "GEMSTONE_COLLECTION:5  Fine Amber Gemstone Recipe", "GEMSTONE_COLLECTION:5  Fine Topaz Gemstone Recipe", "GEMSTONE_COLLECTION:5  Fine Opal Gemstone Recipe", "GEMSTONE_COLLECTION:5  Fine Peridot Gemstone Recipe", "GEMSTONE_COLLECTION:5  Fine Jade Gemstone Recipe", "GEMSTONE_COLLECTION:5  Fine Citrine Gemstone Recipe", "GEMSTONE_COLLECTION:8 Enchanted Book (Prismatic I) Recipe", "GEMSTONE_COLLECTION:9  Flawless Sapphire Gemstone Recipe", "GEMSTONE_COLLECTION:9  Flawless Onyx Gemstone Recipe", "GEMSTONE_COLLECTION:9  Flawless Amethyst Gemstone Recipe", "GEMSTONE_COLLECTION:9  Flawless Aquamarine Gemstone Recipe", "GEMSTONE_COLLECTION:9  Flawless Jasper Gemstone Recipe", "GEMSTONE_COLLECTION:9  Flawless Ruby Gemstone Recipe", "GEMSTONE_COLLECTION:9  Flawless Amber Gemstone Recipe", "GEMSTONE_COLLECTION:9  Flawless Topaz Gemstone Recipe", "GEMSTONE_COLLECTION:9  Flawless Opal Gemstone Recipe", "GEMSTONE_COLLECTION:9  Flawless Peridot Gemstone Recipe", "GEMSTONE_COLLECTION:9  Flawless Jade Gemstone Recipe", "GEMSTONE_COLLECTION:9  Flawless Citrine Gemstone Recipe", "GHAST_TEAR:1 Ghast Minion Recipes", "GLACITE:2 Cold Resistance Potion Recipe", "GLACITE:3 Glacite Amalgamation Dwarven Forge Recipe", "GLACITE:4 [Lvl 1] Glacite Golem Recipe", "GLACITE:5 Frigid Husk Dwarven Forge Recipe", "GLOWSTONE_DUST:1 Glowstone Minion Recipes", "GOLD_INGOT:1 Gold Minion Recipes", "GOLD_INGOT:9 Enchanted Clock Recipe", "GRAVEL:1 Gravel Minion Recipes", "GRAVEL:7 Critical Potion Recipe", "HARD_STONE:1 Hard Stone Minion Recipes", "HARD_STONE:4 Scorched Topaz Dwarven Forge Recipe", "HELIX_LOG:7 Hawk Shard Recipe", "HELMET_OF_THE_PACK: Conflicting Hypixel/NEU Slayer requirements", "HEMOVIBE:1 Vampire Minion Recipes", "HEMOVIBE:4 Enchanted Book (Transylvanian IV) Recipe", "HONEYCOMB:4 Honey Badger Shard Recipe", "HONEYCOMB:7 Queen Bee Shard Recipe", "ICE:1 Ice Minion Recipes", "ICE:11 Glacial Scythe Recipe", "INFERNO_GENERATOR_1: No supported explicit Slayer crafting requirement", "INK_SACK:1 Squid Minion Recipes", "INK_SACK:3:1 Cocoa Beans Minion Recipes", "INK_SACK:3:7 Adrenaline Potion Recipe", "INK_SACK:3:8 Enchanted Book (Replenish I) Recipe", "INK_SACK:4:1 Lapis Minion Recipes", "INK_SACK:6 Blindness Potion Recipe", "IRON_INGOT:1 Iron Minion Recipes", "LARGE_SLAYER_SACK: Conflicting NEU Slayer crafting/item requirements", "LEATHER:1 Cow Minion Recipes", "LEATHER:11 Greater Backpack Recipe", "LEATHER:3 Small Backpack Recipe", "LEATHER:3 [Lvl 1] Horse Recipe", "LEATHER:6 Medium Backpack Recipe", "LEATHER:8 Saddle Recipe", "LEATHER:9 Large Backpack Recipe", "LEGGINGS_OF_THE_PACK: Conflicting Hypixel/NEU Slayer requirements", "LOG:1 Oak Minion Recipes", "LOG:1:1 Spruce Minion Recipes", "LOG:1:3 [Lvl 1] Wolf Recipe", "LOG:2:1 Birch Minion Recipes", "LOG:3:1 Jungle Minion Recipes", "LOG:3:3 [Lvl 1] Ocelot Recipe", "LOG_2:1 Acacia Minion Recipes", "LOG_2:1:1 Dark Oak Minion Recipes", "MAGMA_CREAM:1 Magma Cube Minion Recipes", "MANA_FLUX_POWER_ORB: Conflicting NEU Slayer crafting/item requirements", "MANGROVE_LOG:7 Seagull Shard Recipe", "MEDIUM_SLAYER_SACK: Conflicting NEU Slayer crafting/item requirements", "MELON:1 Melon Minion Recipes", "MITHRIL_ORE:1 Mithril Minion Recipes", "MITHRIL_ORE:3 Spelunker Potion Recipe", "MITHRIL_ORE:3 [Lvl 1] Mithril Golem Recipe", "MOONFLOWER:3 [Lvl 1] Crow Recipe", "MOONFLOWER:7 Enchanted Book (Crop Fever I) Recipe", "MOSQUITO;0: Slayer item is missing from Hypixel item metadata", "MUSHROOM_COLLECTION:1 Mushroom Minion Recipes", "MUSHROOM_COLLECTION:3 [Lvl 1] Bat Recipe", "MUTTON:1 Sheep Minion Recipes", "MUTTON:3 [Lvl 1] Sheep Recipe", "MUTTON:4 Mana Potion Recipe", "MYCEL:1 Mycelium Minion Recipes", "MYCEL:3 [Lvl 1] Mooshroom Cow Recipe", "NETHERRACK:2 Wounded Potion Recipe", "NETHER_STALK:1 Nether Wart Minion Recipes", "OBSIDIAN:1 Obsidian Minion Recipes", "OVERFLUX_POWER_ORB: Conflicting NEU Slayer crafting/item requirements", "PORK:1 Pig Minion Recipes", "PORK:3 [Lvl 1] Pigman Recipe", "POTATO_ITEM:1 Potato Minion Recipes", "POTATO_ITEM:5 Venomous Potion Recipe", "PRIMORDIAL_BOOTS: No supported explicit Slayer crafting requirement", "PRIMORDIAL_CHESTPLATE: No supported explicit Slayer crafting requirement", "PRIMORDIAL_HELMET: No supported explicit Slayer crafting requirement", "PRIMORDIAL_LEGGINGS: No supported explicit Slayer crafting requirement", "PUMPKIN:1 Pumpkin Minion Recipes", "QUARTZ:1 Quartz Minion Recipes", "RABBIT:1 Rabbit Minion Recipes", "RABBIT:3 Rabbit Potion Recipe", "RABBIT:3 [Lvl 1] Rabbit Recipe", "RABBIT:8 Pet Growth Potion Recipe", "RAW_CHICKEN:1 Chicken Minion Recipes", "RAW_CHICKEN:3 [Lvl 1] Chicken Recipe", "RAW_CHICKEN:8 Agility Potion Recipe", "RAW_FISH:1 Cod Minion Recipes", "RAW_FISH:1:1 Salmon Hat Recipe", "RAW_FISH:1:1 Salmon Minion Recipes", "RAW_FISH:1:2 Dodge Potion Recipe", "RAW_FISH:1:6 Salmon Boots Recipe", "RAW_FISH:1:6 Salmon Chestplate Recipe", "RAW_FISH:1:6 Salmon Helmet Recipe", "RAW_FISH:1:6 Salmon Leggings Recipe", "RAW_FISH:2:1 Tropical Fish Minion Recipes", "RAW_FISH:3:1 Pufferfish Minion Recipes", "RAW_FISH:3:5 Enchanted Book (Spiked Hook VI) Recipe", "REDSTONE:1 Redstone Minion Recipes", "REVENANT_GENERATOR_1: No supported explicit Slayer crafting requirement", "REVENANT_VISCERA: No supported explicit Slayer crafting requirement", "RIFT_TROPHY_VAMPIRIC: Slayer item is missing from Hypixel item metadata", "ROTTEN_FLESH:1 Zombie Minion Recipes", "ROTTEN_FLESH:3 [Lvl 1] Zombie Recipe", "RUBY_VEILSHROOM:4 June Bug Shard Recipe", "SAND:1 Sand Minion Recipes", "SAND:1:1 Red Sand Minion Recipes", "SAND:1:3 [Lvl 1] Snail Recipe", "SCORPION_BOW: Conflicting NEU Slayer crafting/item requirements", "SEA_LUMIES:4 Enchanted Book (Scuba I) Recipe", "SLIME_BALL:1 Slime Minion Recipes", "SLIME_BALL:4 Knockback Potion Recipe", "SMALL_SLAYER_SACK: Conflicting NEU Slayer crafting/item requirements", "SOULFLOW: No supported explicit Slayer crafting requirement", "SPIDER_EYE:1 Cave Spider Minion Recipes", "SPONGE:1 Sponge Minion Recipes", "STRING:1 Spider Minion Recipes", "STRING:3 [Lvl 1] Spider Recipe", "SUGAR_CANE:1 Sugar Cane Minion Recipes", "SULPHUR:1 Creeper Minion Recipes", "TARANTULA_GENERATOR_1: No supported explicit Slayer crafting requirement", "TUNGSTEN:3 Refined Tungsten Dwarven Forge Recipe", "TUNGSTEN:4 Tungsten Key Dwarven Forge Recipe", "TUNGSTEN:6 Tungsten Plate Dwarven Forge Recipe", "UMBER:3 Refined Umber Dwarven Forge Recipe", "UMBER:4 Umber Key Dwarven Forge Recipe", "UMBER:6 Umber Plate Dwarven Forge Recipe", "UPGRADE_STONE_FROST: No supported explicit Slayer crafting requirement", "UPGRADE_STONE_GLACIAL: No supported explicit Slayer crafting requirement", "UPGRADE_STONE_SUBZERO: No supported explicit Slayer crafting requirement", "VOIDLING_GENERATOR_1: No supported explicit Slayer crafting requirement", "WATER_LILY:1 Lily Pad Minion Recipes", "WEIRDER_TUBA: Conflicting NEU Slayer crafting/item requirements", "WHEAT:1 Wheat Minion Recipes", "WHEAT:11 Enchanted Hay Bale Recipe" ]
+  "unresolvedRewards" : [ "BLAZE_ROD:1 Blaze Minion Recipes", "BLAZE_ROD:6 [Lvl 1] Blaze Recipe", "BONE:1 Skeleton Minion Recipes", "BONE:3 [Lvl 1] Skeleton Recipe", "CACTUS:1 Cactus Minion Recipes", "CACTUS:3 Resistance Potion Recipe", "CARROT_ITEM:1 Carrot Minion Recipes", "CHILI_PEPPER:3 Capsaicin Eyedrops Recipe", "CHILI_PEPPER:5 Enchanted Book (Cayenne IV) Recipe", "CHILI_PEPPER:8 Enchanted Book (Habanero Tactics IV) Recipe", "CHILI_PEPPER:9 Enchanted Book (Tabasco II) Recipe", "CLAY_BALL:1 Clay Minion Recipes", "COAL:1 Coal Minion Recipes", "COAL:5 [Lvl 1] Wither Skeleton Recipe", "COBBLESTONE:1 Cobblestone Minion Recipes", "COBBLESTONE:3 [Lvl 1] Silverfish Recipe", "COPPER_INGOT:1 Copper Minion Recipes", "DIAMOND:1 Diamond Minion Recipes", "DIAMOND:4 Diamond Scales Recipe", "DOUBLE_PLANT:2 Sunflower Minion Recipes", "EMERALD:1 Emerald Minion Recipes", "ENDER_PEARL:1 Enderman Minion Recipes", "ENDER_STONE:1 End Stone Minion Recipes", "ENDER_STONE:3 [Lvl 1] Endermite Recipe", "FEATHER:3 Archery Potion Recipe", "FIG_LOG:7 Sparrow Shard Recipe", "FINAL_DESTINATION_BOOTS: Conflicting NEU Slayer crafting/item requirements", "FINAL_DESTINATION_CHESTPLATE: Conflicting NEU Slayer crafting/item requirements", "FINAL_DESTINATION_HELMET: Conflicting NEU Slayer crafting/item requirements", "FINAL_DESTINATION_LEGGINGS: Conflicting NEU Slayer crafting/item requirements", "GEMSTONE_COLLECTION:10  Perfect Sapphire Gemstone Dwarven Forge Recipe", "GEMSTONE_COLLECTION:10  Perfect Onyx Gemstone Dwarven Forge Recipe", "GEMSTONE_COLLECTION:10  Perfect Amethyst Gemstone Dwarven Forge Recipe", "GEMSTONE_COLLECTION:10  Perfect Aquamarine Gemstone Dwarven Forge Recipe", "GEMSTONE_COLLECTION:10  Perfect Jasper Gemstone Dwarven Forge Recipe", "GEMSTONE_COLLECTION:10  Perfect Ruby Gemstone Dwarven Forge Recipe", "GEMSTONE_COLLECTION:10  Perfect Amber Gemstone Dwarven Forge Recipe", "GEMSTONE_COLLECTION:10  Perfect Topaz Gemstone Dwarven Forge Recipe", "GEMSTONE_COLLECTION:10  Perfect Opal Gemstone Dwarven Forge Recipe", "GEMSTONE_COLLECTION:10  Perfect Peridot Gemstone Dwarven Forge Recipe", "GEMSTONE_COLLECTION:10  Perfect Jade Gemstone Dwarven Forge Recipe", "GEMSTONE_COLLECTION:10  Perfect Citrine Gemstone Dwarven Forge Recipe", "GEMSTONE_COLLECTION:2  Flawed Sapphire Gemstone Recipe", "GEMSTONE_COLLECTION:2  Flawed Onyx Gemstone Recipe", "GEMSTONE_COLLECTION:2  Flawed Amethyst Gemstone Recipe", "GEMSTONE_COLLECTION:2  Flawed Aquamarine Gemstone Recipe", "GEMSTONE_COLLECTION:2  Flawed Jasper Gemstone Recipe", "GEMSTONE_COLLECTION:2  Flawed Ruby Gemstone Recipe", "GEMSTONE_COLLECTION:2  Flawed Amber Gemstone Recipe", "GEMSTONE_COLLECTION:2  Flawed Topaz Gemstone Recipe", "GEMSTONE_COLLECTION:2  Flawed Opal Gemstone Recipe", "GEMSTONE_COLLECTION:2  Flawed Peridot Gemstone Recipe", "GEMSTONE_COLLECTION:2  Flawed Jade Gemstone Recipe", "GEMSTONE_COLLECTION:2  Flawed Citrine Gemstone Recipe", "GEMSTONE_COLLECTION:5  Fine Sapphire Gemstone Recipe", "GEMSTONE_COLLECTION:5  Fine Onyx Gemstone Recipe", "GEMSTONE_COLLECTION:5  Fine Amethyst Gemstone Recipe", "GEMSTONE_COLLECTION:5  Fine Aquamarine Gemstone Recipe", "GEMSTONE_COLLECTION:5  Fine Jasper Gemstone Recipe", "GEMSTONE_COLLECTION:5  Fine Ruby Gemstone Recipe", "GEMSTONE_COLLECTION:5  Fine Amber Gemstone Recipe", "GEMSTONE_COLLECTION:5  Fine Topaz Gemstone Recipe", "GEMSTONE_COLLECTION:5  Fine Opal Gemstone Recipe", "GEMSTONE_COLLECTION:5  Fine Peridot Gemstone Recipe", "GEMSTONE_COLLECTION:5  Fine Jade Gemstone Recipe", "GEMSTONE_COLLECTION:5  Fine Citrine Gemstone Recipe", "GEMSTONE_COLLECTION:8 Enchanted Book (Prismatic I) Recipe", "GEMSTONE_COLLECTION:9  Flawless Sapphire Gemstone Recipe", "GEMSTONE_COLLECTION:9  Flawless Onyx Gemstone Recipe", "GEMSTONE_COLLECTION:9  Flawless Amethyst Gemstone Recipe", "GEMSTONE_COLLECTION:9  Flawless Aquamarine Gemstone Recipe", "GEMSTONE_COLLECTION:9  Flawless Jasper Gemstone Recipe", "GEMSTONE_COLLECTION:9  Flawless Ruby Gemstone Recipe", "GEMSTONE_COLLECTION:9  Flawless Amber Gemstone Recipe", "GEMSTONE_COLLECTION:9  Flawless Topaz Gemstone Recipe", "GEMSTONE_COLLECTION:9  Flawless Opal Gemstone Recipe", "GEMSTONE_COLLECTION:9  Flawless Peridot Gemstone Recipe", "GEMSTONE_COLLECTION:9  Flawless Jade Gemstone Recipe", "GEMSTONE_COLLECTION:9  Flawless Citrine Gemstone Recipe", "GHAST_TEAR:1 Ghast Minion Recipes", "GLACITE:2 Cold Resistance Potion Recipe", "GLACITE:3 Glacite Amalgamation Dwarven Forge Recipe", "GLACITE:4 [Lvl 1] Glacite Golem Recipe", "GLACITE:5 Frigid Husk Dwarven Forge Recipe", "GLOWSTONE_DUST:1 Glowstone Minion Recipes", "GOLD_INGOT:1 Gold Minion Recipes", "GOLD_INGOT:9 Enchanted Clock Recipe", "GRAVEL:1 Gravel Minion Recipes", "GRAVEL:7 Critical Potion Recipe", "HARD_STONE:1 Hard Stone Minion Recipes", "HARD_STONE:4 Scorched Topaz Dwarven Forge Recipe", "HELIX_LOG:7 Hawk Shard Recipe", "HEMOVIBE:1 Vampire Minion Recipes", "HEMOVIBE:4 Enchanted Book (Transylvanian IV) Recipe", "HONEYCOMB:4 Honey Badger Shard Recipe", "HONEYCOMB:7 Queen Bee Shard Recipe", "HUNTER_RING: Conflicting NEU Slayer crafting/item requirements", "ICE:1 Ice Minion Recipes", "ICE:11 Glacial Scythe Recipe", "INFERNO_GENERATOR_1: No supported explicit Slayer crafting requirement", "INK_SACK:1 Squid Minion Recipes", "INK_SACK:3:1 Cocoa Beans Minion Recipes", "INK_SACK:3:7 Adrenaline Potion Recipe", "INK_SACK:3:8 Enchanted Book (Replenish I) Recipe", "INK_SACK:4:1 Lapis Minion Recipes", "INK_SACK:6 Blindness Potion Recipe", "IRON_INGOT:1 Iron Minion Recipes", "LEATHER:1 Cow Minion Recipes", "LEATHER:11 Greater Backpack Recipe", "LEATHER:3 Small Backpack Recipe", "LEATHER:3 [Lvl 1] Horse Recipe", "LEATHER:6 Medium Backpack Recipe", "LEATHER:8 Saddle Recipe", "LEATHER:9 Large Backpack Recipe", "LOG:1 Oak Minion Recipes", "LOG:1:1 Spruce Minion Recipes", "LOG:1:3 [Lvl 1] Wolf Recipe", "LOG:2:1 Birch Minion Recipes", "LOG:3:1 Jungle Minion Recipes", "LOG:3:3 [Lvl 1] Ocelot Recipe", "LOG_2:1 Acacia Minion Recipes", "LOG_2:1:1 Dark Oak Minion Recipes", "MAGMA_CREAM:1 Magma Cube Minion Recipes", "MANA_FLUX_POWER_ORB: Conflicting NEU Slayer crafting/item requirements", "MANGROVE_LOG:7 Seagull Shard Recipe", "MEDIUM_SLAYER_SACK: Conflicting NEU Slayer crafting/item requirements", "MELON:1 Melon Minion Recipes", "MITHRIL_ORE:1 Mithril Minion Recipes", "MITHRIL_ORE:3 Spelunker Potion Recipe", "MITHRIL_ORE:3 [Lvl 1] Mithril Golem Recipe", "MOONFLOWER:3 [Lvl 1] Crow Recipe", "MOONFLOWER:7 Enchanted Book (Crop Fever I) Recipe", "MOSQUITO;0: Slayer item is missing from Hypixel item metadata", "MUSHROOM_COLLECTION:1 Mushroom Minion Recipes", "MUSHROOM_COLLECTION:3 [Lvl 1] Bat Recipe", "MUTTON:1 Sheep Minion Recipes", "MUTTON:3 [Lvl 1] Sheep Recipe", "MUTTON:4 Mana Potion Recipe", "MYCEL:1 Mycelium Minion Recipes", "MYCEL:3 [Lvl 1] Mooshroom Cow Recipe", "NETHERRACK:2 Wounded Potion Recipe", "NETHER_STALK:1 Nether Wart Minion Recipes", "OBSIDIAN:1 Obsidian Minion Recipes", "OVERFLUX_POWER_ORB: Conflicting NEU Slayer crafting/item requirements", "PLASMAFLUX_POWER_ORB: Conflicting Hypixel/NEU Slayer requirements", "PORK:1 Pig Minion Recipes", "PORK:3 [Lvl 1] Pigman Recipe", "POTATO_ITEM:1 Potato Minion Recipes", "POTATO_ITEM:5 Venomous Potion Recipe", "PRIMORDIAL_BOOTS: No supported explicit Slayer crafting requirement", "PRIMORDIAL_CHESTPLATE: No supported explicit Slayer crafting requirement", "PRIMORDIAL_HELMET: No supported explicit Slayer crafting requirement", "PRIMORDIAL_LEGGINGS: No supported explicit Slayer crafting requirement", "PUMPKIN:1 Pumpkin Minion Recipes", "QUARTZ:1 Quartz Minion Recipes", "RABBIT:1 Rabbit Minion Recipes", "RABBIT:3 Rabbit Potion Recipe", "RABBIT:3 [Lvl 1] Rabbit Recipe", "RABBIT:8 Pet Growth Potion Recipe", "RAW_CHICKEN:1 Chicken Minion Recipes", "RAW_CHICKEN:3 [Lvl 1] Chicken Recipe", "RAW_CHICKEN:8 Agility Potion Recipe", "RAW_FISH:1 Cod Minion Recipes", "RAW_FISH:1:1 Salmon Hat Recipe", "RAW_FISH:1:1 Salmon Minion Recipes", "RAW_FISH:1:2 Dodge Potion Recipe", "RAW_FISH:1:6 Salmon Boots Recipe", "RAW_FISH:1:6 Salmon Chestplate Recipe", "RAW_FISH:1:6 Salmon Helmet Recipe", "RAW_FISH:1:6 Salmon Leggings Recipe", "RAW_FISH:2:1 Tropical Fish Minion Recipes", "RAW_FISH:3:1 Pufferfish Minion Recipes", "RAW_FISH:3:5 Enchanted Book (Spiked Hook VI) Recipe", "REDSTONE:1 Redstone Minion Recipes", "REVENANT_GENERATOR_1: No supported explicit Slayer crafting requirement", "REVENANT_VISCERA: No supported explicit Slayer crafting requirement", "RIFT_TROPHY_VAMPIRIC: Slayer item is missing from Hypixel item metadata", "ROTTEN_FLESH:1 Zombie Minion Recipes", "ROTTEN_FLESH:3 [Lvl 1] Zombie Recipe", "RUBY_VEILSHROOM:4 June Bug Shard Recipe", "SAND:1 Sand Minion Recipes", "SAND:1:1 Red Sand Minion Recipes", "SAND:1:3 [Lvl 1] Snail Recipe", "SCORPION_BOW: Conflicting NEU Slayer crafting/item requirements", "SEA_LUMIES:4 Enchanted Book (Scuba I) Recipe", "SLIME_BALL:1 Slime Minion Recipes", "SLIME_BALL:4 Knockback Potion Recipe", "SMALL_SLAYER_SACK: Conflicting NEU Slayer crafting/item requirements", "SOULFLOW: No supported explicit Slayer crafting requirement", "SPIDER_EYE:1 Cave Spider Minion Recipes", "SPONGE:1 Sponge Minion Recipes", "STRING:1 Spider Minion Recipes", "STRING:3 [Lvl 1] Spider Recipe", "SUGAR_CANE:1 Sugar Cane Minion Recipes", "SULPHUR:1 Creeper Minion Recipes", "TARANTULA_GENERATOR_1: No supported explicit Slayer crafting requirement", "TUNGSTEN:3 Refined Tungsten Dwarven Forge Recipe", "TUNGSTEN:4 Tungsten Key Dwarven Forge Recipe", "TUNGSTEN:6 Tungsten Plate Dwarven Forge Recipe", "UMBER:3 Refined Umber Dwarven Forge Recipe", "UMBER:4 Umber Key Dwarven Forge Recipe", "UMBER:6 Umber Plate Dwarven Forge Recipe", "UPGRADE_STONE_FROST: No supported explicit Slayer crafting requirement", "UPGRADE_STONE_GLACIAL: No supported explicit Slayer crafting requirement", "UPGRADE_STONE_SUBZERO: No supported explicit Slayer crafting requirement", "VOIDLING_GENERATOR_1: No supported explicit Slayer crafting requirement", "WATER_LILY:1 Lily Pad Minion Recipes", "WEIRDER_TUBA: Conflicting NEU Slayer crafting/item requirements", "WHEAT:1 Wheat Minion Recipes", "WHEAT:11 Enchanted Hay Bale Recipe" ]
 }

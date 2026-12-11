@@ -4866,7 +4866,7 @@
         "minimumLevel" : 6,
         "type" : "slayer"
       } ],
-      "sources" : [ "https://api.hypixel.net/v2/resources/skyblock/items", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/4b71c066be4b56cf60690861aff5c44a77b3a1b1" ]
+      "sources" : [ "https://api.hypixel.net/v2/resources/skyblock/items", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/4b71c066be4b56cf60690861aff5c44a77b3a1b1", "https://hypixelskyblock.minecraft.wiki/?title=Healing_Ring" ]
     },
     "craft/HEALING_TALISMAN" : {
       "requirements" : [ {
@@ -4875,7 +4875,7 @@
         "minimumLevel" : 3,
         "type" : "slayer"
       } ],
-      "sources" : [ "https://api.hypixel.net/v2/resources/skyblock/items", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/f1b7cab3ca35afe5c15474cdae794cb92a8b8e7d" ]
+      "sources" : [ "https://api.hypixel.net/v2/resources/skyblock/items", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/f1b7cab3ca35afe5c15474cdae794cb92a8b8e7d", "https://hypixelskyblock.minecraft.wiki/?title=Healing_Talisman" ]
     },
     "craft/HEARTFIRE_DAGGER" : {
       "requirements" : [ {

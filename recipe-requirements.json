@@ -3358,7 +3358,7 @@
         "minimumTier" : 5,
         "type" : "collection"
       } ],
-      "sources" : [ "https://api.hypixel.net/v2/resources/skyblock/collections", "https://api.hypixel.net/v2/resources/skyblock/items", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/2f2f3883436e087f533244138542e9fa73842e6f" ]
+      "sources" : [ "https://api.hypixel.net/v2/resources/skyblock/collections", "https://api.hypixel.net/v2/resources/skyblock/items", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/19d2392053a36c9e6bc54ed7f27a91b37859046f" ]
     },
     "craft/EXPLOSIVE_BOW" : {
       "requirements" : [ {
@@ -4993,7 +4993,7 @@
         "minimumTier" : 6,
         "type" : "collection"
       } ],
-      "sources" : [ "https://api.hypixel.net/v2/resources/skyblock/collections", "https://api.hypixel.net/v2/resources/skyblock/items", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/37e8728e8101d99e9e5cdc9e3a36a5faa5fee048" ]
+      "sources" : [ "https://api.hypixel.net/v2/resources/skyblock/collections", "https://api.hypixel.net/v2/resources/skyblock/items", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/5ee553d45557070d786eaa1256655cbc64b9d3b1" ]
     },
     "craft/HELLFIRE_ROD" : {
       "requirements" : [ {

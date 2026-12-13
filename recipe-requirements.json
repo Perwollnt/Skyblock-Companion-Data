@@ -6207,7 +6207,7 @@
     "craft/MAGMA_LORD_GAUNTLET" : {
       "gate" : "none",
       "requirements" : [ ],
-      "sources" : [ "https://hypixelskyblock.minecraft.wiki/?title=Magma_Lord_Necklace", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/5ad9164a712d52af71bc922f33e366b89f88bb59", "https://api.hypixel.net/v2/resources/skyblock/collections" ]
+      "sources" : [ "https://hypixelskyblock.minecraft.wiki/?title=Magma_Lord_Necklace", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/4c225adfb11f7ee661af939224e4feb5dfd820ae", "https://api.hypixel.net/v2/resources/skyblock/collections" ]
     },
     "craft/MAGMA_NECKLACE" : {
       "requirements" : [ {
@@ -6633,7 +6633,7 @@
         "minimumTier" : 2,
         "type" : "collection"
       } ],
-      "sources" : [ "https://api.hypixel.net/v2/resources/skyblock/collections", "https://api.hypixel.net/v2/resources/skyblock/items", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/440947e00f8ff1e27f13f2ba16e4c210db5e193b" ]
+      "sources" : [ "https://api.hypixel.net/v2/resources/skyblock/collections", "https://api.hypixel.net/v2/resources/skyblock/items", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/6ff3afd41208b0bca24dc0ed7f706496ef6fe5e6" ]
     },
     "craft/MIRRORED_BOW" : {
       "gate" : "none",
@@ -7257,9 +7257,9 @@
     },
     "craft/PLASMAFLUX_POWER_ORB" : {
       "requirements" : [ {
-        "description" : "Requires Wolf Slayer level 7 (reward claimed).",
+        "description" : "Requires Wolf Slayer level 8 (reward claimed).",
         "id" : "wolf",
-        "minimumLevel" : 7,
+        "minimumLevel" : 8,
         "type" : "slayer"
       } ],
       "sources" : [ "https://api.hypixel.net/v2/resources/skyblock/items", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/b8dccdda537c15f1d867b873a9c2a882e427e006", "https://hypixelskyblock.minecraft.wiki/?title=Plasmaflux_Power_Orb" ]

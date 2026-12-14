@@ -2066,6 +2066,11 @@
       } ],
       "sources" : [ "https://hypixelskyblock.minecraft.wiki/?title=Enchanted_Carrot_on_a_Stick", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/73a9e1c15140db8b614183888c32f7c6cde6d058" ]
     },
+    "craft/ENCHANTED_CHARCOAL" : {
+      "gate" : "none",
+      "requirements" : [ ],
+      "sources" : [ "https://hypixelskyblock.minecraft.wiki/?title=Enchanted_Charcoal", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/18c983568bde9230c6cabd25ed8a16f090c488bf", "https://api.hypixel.net/v2/resources/skyblock/collections" ]
+    },
     "craft/ENCHANTED_CLAY_BALL" : {
       "requirements" : [ {
         "description" : "Requires Clay Ball collection tier 3.",
@@ -2186,7 +2191,7 @@
         "minimumTier" : 7,
         "type" : "collection"
       } ],
-      "sources" : [ "https://api.hypixel.net/v2/resources/skyblock/collections", "https://api.hypixel.net/v2/resources/skyblock/items", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/acc5033e4a21a73a71a4d0b81214e902b68d26e0" ]
+      "sources" : [ "https://api.hypixel.net/v2/resources/skyblock/collections", "https://api.hypixel.net/v2/resources/skyblock/items", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/876b5b851426e20cd944d04961fb0cc31084afe0" ]
     },
     "craft/ENCHANTED_COOKIE" : {
       "requirements" : [ {

@@ -12,8 +12,8 @@
     },
     "craft/AATROX_BATPHONE" : {
       "requirements" : [ {
-        "description" : "Requires Wolf Slayer level 3 (reward claimed).",
-        "id" : "wolf",
+        "description" : "Requires Zombie Slayer level 3 (reward claimed).",
+        "id" : "zombie",
         "minimumLevel" : 3,
         "type" : "slayer"
       } ],
@@ -3123,6 +3123,15 @@
       } ],
       "sources" : [ "https://api.hypixel.net/v2/resources/skyblock/collections", "https://api.hypixel.net/v2/resources/skyblock/items", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/c94a95ba9635df241de88aa02538362262d0381a" ]
     },
+    "craft/ENCHANTED_TIME_CLOCK" : {
+      "requirements" : [ {
+        "description" : "Requires Gold Ingot collection tier 9.",
+        "id" : "GOLD_INGOT",
+        "minimumTier" : 9,
+        "type" : "collection"
+      } ],
+      "sources" : [ "https://hypixelskyblock.minecraft.wiki/?title=Enchanted_Clock", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/6eb41665331bfe56fe144450d1b7986b312be199" ]
+    },
     "craft/ENCHANTED_TITANIUM" : {
       "gate" : "none",
       "requirements" : [ ],
@@ -3896,15 +3905,6 @@
         "type" : "collection"
       } ],
       "sources" : [ "https://api.hypixel.net/v2/resources/skyblock/collections", "https://api.hypixel.net/v2/resources/skyblock/items", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/2e007b452a0d835d571a7d5adf7473f78716d17c" ]
-    },
-    "craft/FISH_HAT" : {
-      "requirements" : [ {
-        "description" : "Requires Raw Cod collection tier 1.",
-        "id" : "RAW_FISH",
-        "minimumTier" : 1,
-        "type" : "collection"
-      } ],
-      "sources" : [ "https://hypixelskyblock.minecraft.wiki/?title=Fish_Hat", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/b7edbee957c87e91405c7569c4c558231143a337" ]
     },
     "craft/FLAME_BREAKER_BOOTS" : {
       "requirements" : [ {

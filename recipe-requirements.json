@@ -3848,11 +3848,6 @@
       } ],
       "sources" : [ "https://api.hypixel.net/v2/resources/skyblock/items", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/51e97e5e93d6b102a698f32c238c38181baff923", "https://hypixelskyblock.minecraft.wiki/?title=Firedust_Dagger" ]
     },
-    "craft/FIREWORK" : {
-      "gate" : "none",
-      "requirements" : [ ],
-      "sources" : [ "https://hypixelskyblock.minecraft.wiki/?title=Firework_Rocket", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/528421618df08e8b6ffb83d60911078b54121247", "https://api.hypixel.net/v2/resources/skyblock/collections" ]
-    },
     "craft/FIRE_FREEZE_STAFF" : {
       "gate" : "none",
       "requirements" : [ ],

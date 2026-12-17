@@ -5593,7 +5593,7 @@
     "craft/LAPIS_BLOCK" : {
       "gate" : "none",
       "requirements" : [ ],
-      "sources" : [ "https://hypixelskyblock.minecraft.wiki/?title=Block_of_Lapis_Lazuli", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/04719c77b922b7fa42f3bd95501d2d8cfd6765b7", "https://api.hypixel.net/v2/resources/skyblock/collections" ]
+      "sources" : [ "https://hypixelskyblock.minecraft.wiki/?title=Block_of_Lapis_Lazuli", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/898248914eaae693491429e9da94a6de45f173e4", "https://api.hypixel.net/v2/resources/skyblock/collections" ]
     },
     "craft/LAPIS_PICKAXE" : {
       "requirements" : [ {

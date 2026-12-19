@@ -5561,7 +5561,7 @@
         "minimumTier" : 3,
         "type" : "collection"
       } ],
-      "sources" : [ "https://api.hypixel.net/v2/resources/skyblock/collections", "https://api.hypixel.net/v2/resources/skyblock/items", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/938dfc53d393032f00a6ddf94ec0f96514197b1d" ]
+      "sources" : [ "https://api.hypixel.net/v2/resources/skyblock/collections", "https://api.hypixel.net/v2/resources/skyblock/items", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/b73be3679f4367973240b1df5aaac8e1d673fc3e" ]
     },
     "craft/LAPIS_ARMOR_CHESTPLATE" : {
       "requirements" : [ {
@@ -5570,7 +5570,7 @@
         "minimumTier" : 3,
         "type" : "collection"
       } ],
-      "sources" : [ "https://api.hypixel.net/v2/resources/skyblock/collections", "https://api.hypixel.net/v2/resources/skyblock/items", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/cad3562debc1f518cfe3ad0102470ce437d86a0f" ]
+      "sources" : [ "https://api.hypixel.net/v2/resources/skyblock/collections", "https://api.hypixel.net/v2/resources/skyblock/items", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/ebc5a8dc9dbbce8fd25c704b17863d5fc590ba34" ]
     },
     "craft/LAPIS_ARMOR_HELMET" : {
       "requirements" : [ {
@@ -5579,7 +5579,7 @@
         "minimumTier" : 3,
         "type" : "collection"
       } ],
-      "sources" : [ "https://api.hypixel.net/v2/resources/skyblock/collections", "https://api.hypixel.net/v2/resources/skyblock/items", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/0b0a6c0a730c483bab773b2584bdd2c7d21e5598" ]
+      "sources" : [ "https://api.hypixel.net/v2/resources/skyblock/collections", "https://api.hypixel.net/v2/resources/skyblock/items", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/fa75fa39ac8e20571aa34504e327e1c857d71c22" ]
     },
     "craft/LAPIS_ARMOR_LEGGINGS" : {
       "requirements" : [ {
@@ -5588,7 +5588,7 @@
         "minimumTier" : 3,
         "type" : "collection"
       } ],
-      "sources" : [ "https://api.hypixel.net/v2/resources/skyblock/collections", "https://api.hypixel.net/v2/resources/skyblock/items", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/6c6dd88c6771f056ddd288db3a2938d9ec33f51d" ]
+      "sources" : [ "https://api.hypixel.net/v2/resources/skyblock/collections", "https://api.hypixel.net/v2/resources/skyblock/items", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/0f048527188e5cf06d2231dd9d1eb452b9e7c3c4" ]
     },
     "craft/LAPIS_BLOCK" : {
       "gate" : "none",

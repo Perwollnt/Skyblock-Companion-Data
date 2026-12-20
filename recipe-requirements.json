@@ -478,7 +478,7 @@
     "craft/BAYOU_WATER_ORB" : {
       "gate" : "none",
       "requirements" : [ ],
-      "sources" : [ "https://hypixelskyblock.minecraft.wiki/?title=Bayou_Water_Orb", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/1b9b165c46e2e03c547f3f46d9ec6474ba82a60a", "https://api.hypixel.net/v2/resources/skyblock/collections" ]
+      "sources" : [ "https://hypixelskyblock.minecraft.wiki/?title=Bayou_Water_Orb", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/6a28f3f81391e7b54741f84fcc2f885da7961174", "https://api.hypixel.net/v2/resources/skyblock/collections" ]
     },
     "craft/BEACON_1" : {
       "requirements" : [ {
@@ -755,7 +755,7 @@
         "minimumLevel" : 7,
         "type" : "slayer"
       } ],
-      "sources" : [ "https://api.hypixel.net/v2/resources/skyblock/items", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/b7b79de56d12bf7ce4212f03979c4ac194d95475" ]
+      "sources" : [ "https://api.hypixel.net/v2/resources/skyblock/items", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/b7b79de56d12bf7ce4212f03979c4ac194d95475", "https://hypixelskyblock.minecraft.wiki/?title=Blood_Injector" ]
     },
     "craft/BLOOD_SOAKED_COINS" : {
       "gate" : "none",
@@ -5203,7 +5203,7 @@
     "craft/HOTSPOT_WATER_ORB" : {
       "gate" : "none",
       "requirements" : [ ],
-      "sources" : [ "https://hypixelskyblock.minecraft.wiki/?title=Hotspot_Water_Orb", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/c68c487a127ca1e2e214e4fdfbd6b5378eea3c36", "https://api.hypixel.net/v2/resources/skyblock/collections" ]
+      "sources" : [ "https://hypixelskyblock.minecraft.wiki/?title=Hotspot_Water_Orb", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/250277563d7714e585d7f059e9416d05c4140f3b", "https://api.hypixel.net/v2/resources/skyblock/collections" ]
     },
     "craft/HOT_BAIT" : {
       "requirements" : [ {
@@ -5838,7 +5838,7 @@
     "craft/LAVA_WATER_ORB" : {
       "gate" : "none",
       "requirements" : [ ],
-      "sources" : [ "https://hypixelskyblock.minecraft.wiki/?title=Lava_Water_Orb", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/53eb0dbb8ba53dd6141b15a6a62a89cea594c571", "https://api.hypixel.net/v2/resources/skyblock/collections" ]
+      "sources" : [ "https://hypixelskyblock.minecraft.wiki/?title=Lava_Water_Orb", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/d0704d9befbd0ce415b316635301e0f3b36cf1a8", "https://api.hypixel.net/v2/resources/skyblock/collections" ]
     },
     "craft/LAZULIAN_BRAIN" : {
       "requirements" : [ {
@@ -6060,7 +6060,7 @@
     "craft/LOTUS_WATER_ORB" : {
       "gate" : "none",
       "requirements" : [ ],
-      "sources" : [ "https://hypixelskyblock.minecraft.wiki/?title=Lotus_Water_Orb", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/58c78fbd4615f1bf43d5a9afe3982bea83a957f1", "https://api.hypixel.net/v2/resources/skyblock/collections" ]
+      "sources" : [ "https://hypixelskyblock.minecraft.wiki/?title=Lotus_Water_Orb", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/7b2022bd79830fb6319a579c5bf0918b83945529", "https://api.hypixel.net/v2/resources/skyblock/collections" ]
     },
     "craft/LUMBERJACK_ARTIFACT" : {
       "requirements" : [ {
@@ -8278,7 +8278,7 @@
     "craft/SHARK_WATER_ORB" : {
       "gate" : "none",
       "requirements" : [ ],
-      "sources" : [ "https://hypixelskyblock.minecraft.wiki/?title=Shark_Water_Orb", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/6e2aa0d2183a34d21b63619903d882bf65ccc541", "https://api.hypixel.net/v2/resources/skyblock/collections" ]
+      "sources" : [ "https://hypixelskyblock.minecraft.wiki/?title=Shark_Water_Orb", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/7f0d550735ef0554b47770c45e641f44ad6b1109", "https://api.hypixel.net/v2/resources/skyblock/collections" ]
     },
     "craft/SHARP_SHARK_TOOTH_NECKLACE" : {
       "gate" : "none",
@@ -9006,7 +9006,7 @@
     "craft/SPOOKY_WATER_ORB" : {
       "gate" : "none",
       "requirements" : [ ],
-      "sources" : [ "https://hypixelskyblock.minecraft.wiki/?title=Spooky_Water_Orb", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/88a371a5696df96639cd3b9fd1e2ec4e4a4f7738", "https://api.hypixel.net/v2/resources/skyblock/collections" ]
+      "sources" : [ "https://hypixelskyblock.minecraft.wiki/?title=Spooky_Water_Orb", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/2e5898d0057d42025a91b0ed57c4633604281b02", "https://api.hypixel.net/v2/resources/skyblock/collections" ]
     },
     "craft/SQUASH_RING" : {
       "gate" : "none",
@@ -9876,7 +9876,7 @@
     "craft/WATER_ORB" : {
       "gate" : "none",
       "requirements" : [ ],
-      "sources" : [ "https://hypixelskyblock.minecraft.wiki/?title=Water_Orb", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/68b5090135a773e4111438b41f6a0ca47b135dc8", "https://api.hypixel.net/v2/resources/skyblock/collections" ]
+      "sources" : [ "https://hypixelskyblock.minecraft.wiki/?title=Water_Orb", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/4ad9e2ed997b1d1078864bae981e208e52e5fb2c", "https://api.hypixel.net/v2/resources/skyblock/collections" ]
     },
     "craft/WEATHERED_POCKET_LIGHTNING_ROD" : {
       "requirements" : [ {
@@ -9949,7 +9949,7 @@
     "craft/WINTER_WATER_ORB" : {
       "gate" : "none",
       "requirements" : [ ],
-      "sources" : [ "https://hypixelskyblock.minecraft.wiki/?title=Winter_Water_Orb", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/c46d488259c5cc07d8cdca84fbd14261426933a7", "https://api.hypixel.net/v2/resources/skyblock/collections" ]
+      "sources" : [ "https://hypixelskyblock.minecraft.wiki/?title=Winter_Water_Orb", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/19e4369c25e657dc499afa447cb5991999bfdb68", "https://api.hypixel.net/v2/resources/skyblock/collections" ]
     },
     "craft/WITHER_RELIC" : {
       "gate" : "none",

@@ -270,7 +270,7 @@
     "craft/ANVIL" : {
       "gate" : "none",
       "requirements" : [ ],
-      "sources" : [ "https://hypixelskyblock.minecraft.wiki/?title=Anvil", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/ee05686d178713842d250e12cb5144f8a6d5e9e8", "https://api.hypixel.net/v2/resources/skyblock/collections" ]
+      "sources" : [ "https://hypixelskyblock.minecraft.wiki/?title=Anvil", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/3379ee5fd9ac24dbc0d4b9e105b5bfcd5e0e9d38", "https://api.hypixel.net/v2/resources/skyblock/collections" ]
     },
     "craft/APEX_PRAEDATOR" : {
       "requirements" : [ {

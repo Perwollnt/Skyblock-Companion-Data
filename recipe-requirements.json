@@ -3229,6 +3229,11 @@
       } ],
       "sources" : [ "https://api.hypixel.net/v2/resources/skyblock/collections", "https://api.hypixel.net/v2/resources/skyblock/items", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/e52153590f57c48117395f019873214c2ea28f87" ]
     },
+    "craft/ENDER_CHEST" : {
+      "gate" : "none",
+      "requirements" : [ ],
+      "sources" : [ "https://hypixelskyblock.minecraft.wiki/?title=Ender_Chest", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/50a487b646e9137fc911fe29f8bb6282333f1d9a", "https://api.hypixel.net/v2/resources/skyblock/collections" ]
+    },
     "craft/ENDER_RELIC" : {
       "requirements" : [ {
         "description" : "Requires Enderman Slayer level 7 (reward claimed).",

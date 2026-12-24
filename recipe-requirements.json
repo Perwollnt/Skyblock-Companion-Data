@@ -8356,7 +8356,7 @@
     "craft/SIGN" : {
       "gate" : "none",
       "requirements" : [ ],
-      "sources" : [ "https://hypixelskyblock.minecraft.wiki/?title=Sign", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/c95fa0ae56d3a4d87dab181ffd8b501903b61e12", "https://api.hypixel.net/v2/resources/skyblock/collections" ]
+      "sources" : [ "https://hypixelskyblock.minecraft.wiki/?title=Oak_Sign", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/c95fa0ae56d3a4d87dab181ffd8b501903b61e12", "https://api.hypixel.net/v2/resources/skyblock/collections" ]
     },
     "craft/SILENCE_BLOCK" : {
       "requirements" : [ {

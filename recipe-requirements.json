@@ -1881,7 +1881,7 @@
     "craft/EMERALD_ARTIFACT" : {
       "gate" : "none",
       "requirements" : [ ],
-      "sources" : [ "https://hypixelskyblock.minecraft.wiki/?title=Emerald_Artifact", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/a8794e45c6acec35de89cd8e44d957249942842e", "https://api.hypixel.net/v2/resources/skyblock/collections" ]
+      "sources" : [ "https://hypixelskyblock.minecraft.wiki/?title=Emerald_Artifact", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/9cdc558775482353093be414f57fa84be23243c8", "https://api.hypixel.net/v2/resources/skyblock/collections" ]
     },
     "craft/EMERALD_BLADE" : {
       "requirements" : [ {
@@ -1904,7 +1904,7 @@
         "minimumTier" : 7,
         "type" : "collection"
       } ],
-      "sources" : [ "https://api.hypixel.net/v2/resources/skyblock/collections", "https://api.hypixel.net/v2/resources/skyblock/items", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/0573749ee79efd2336f9c38d112a1b976fcb9309" ]
+      "sources" : [ "https://api.hypixel.net/v2/resources/skyblock/collections", "https://api.hypixel.net/v2/resources/skyblock/items", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/84029981437d5a0b5ae35fc2f323758ca8134cf1" ]
     },
     "craft/EMERALD_TALISMAN" : {
       "requirements" : [ {
@@ -3368,7 +3368,7 @@
         "minimumTier" : 7,
         "type" : "collection"
       } ],
-      "sources" : [ "https://api.hypixel.net/v2/resources/skyblock/collections", "https://api.hypixel.net/v2/resources/skyblock/items", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/4ee8fdf463f10962d21e1e0a64145649cb25cd43" ]
+      "sources" : [ "https://api.hypixel.net/v2/resources/skyblock/collections", "https://api.hypixel.net/v2/resources/skyblock/items", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/56b0b8bb1924e712f94c64fae04186c73eb70c86" ]
     },
     "craft/EXPERIENCE_RING" : {
       "requirements" : [ {
@@ -4825,7 +4825,7 @@
         "minimumTier" : 8,
         "type" : "collection"
       } ],
-      "sources" : [ "https://api.hypixel.net/v2/resources/skyblock/collections", "https://api.hypixel.net/v2/resources/skyblock/items", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/9ac52bfd00386d5ef3363b0ecd4dd49ee8d336d2" ]
+      "sources" : [ "https://api.hypixel.net/v2/resources/skyblock/collections", "https://api.hypixel.net/v2/resources/skyblock/items", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/f9512d2c168fe540c5a8ec6012a08ef03e9411cb" ]
     },
     "craft/HASTE_BLOCK" : {
       "requirements" : [ {
@@ -4843,7 +4843,7 @@
         "minimumTier" : 6,
         "type" : "collection"
       } ],
-      "sources" : [ "https://api.hypixel.net/v2/resources/skyblock/collections", "https://api.hypixel.net/v2/resources/skyblock/items", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/49e7b7a5aa90833f2ff4a98fc3ccbed8d5595e5d" ]
+      "sources" : [ "https://api.hypixel.net/v2/resources/skyblock/collections", "https://api.hypixel.net/v2/resources/skyblock/items", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/5bac870a60f46f20c0da224081309a2466a6d039" ]
     },
     "craft/HASTE_TALISMAN" : {
       "requirements" : [ {

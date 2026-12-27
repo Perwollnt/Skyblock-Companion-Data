@@ -523,7 +523,7 @@
         "minimumTier" : 1,
         "type" : "collection"
       } ],
-      "sources" : [ "https://api.hypixel.net/v2/resources/skyblock/collections", "https://api.hypixel.net/v2/resources/skyblock/items", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/818ac634fc745c6f5eadb658447b628ef8be2cac" ]
+      "sources" : [ "https://api.hypixel.net/v2/resources/skyblock/collections", "https://api.hypixel.net/v2/resources/skyblock/items", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/a7a89d703a722637aad61034d1d13ab0dacf88a2" ]
     },
     "craft/BEGINNER_FORAGING_SACK" : {
       "requirements" : [ {
@@ -5684,7 +5684,7 @@
         "minimumTier" : 9,
         "type" : "collection"
       } ],
-      "sources" : [ "https://api.hypixel.net/v2/resources/skyblock/collections", "https://api.hypixel.net/v2/resources/skyblock/items", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/10a8831cbf85a312d9c9fa823d0c65dbbe11fc30" ]
+      "sources" : [ "https://api.hypixel.net/v2/resources/skyblock/collections", "https://api.hypixel.net/v2/resources/skyblock/items", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/ff75405098354b16d3912d6dc3dd65d00d2bfb6e" ]
     },
     "craft/LARGE_ENCHANTED_FORAGING_SACK" : {
       "requirements" : [ {
@@ -5725,7 +5725,7 @@
         "minimumTier" : 8,
         "type" : "collection"
       } ],
-      "sources" : [ "https://api.hypixel.net/v2/resources/skyblock/collections", "https://api.hypixel.net/v2/resources/skyblock/items", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/a0a2db2d5aa6007ee788e19935f859ebad2c1d3c" ]
+      "sources" : [ "https://api.hypixel.net/v2/resources/skyblock/collections", "https://api.hypixel.net/v2/resources/skyblock/items", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/0ee45764da820c6d206a261e0d0a658825eb815c" ]
     },
     "craft/LARGE_FISH_BOWL" : {
       "requirements" : [ {
@@ -6424,7 +6424,7 @@
         "minimumTier" : 6,
         "type" : "collection"
       } ],
-      "sources" : [ "https://api.hypixel.net/v2/resources/skyblock/collections", "https://api.hypixel.net/v2/resources/skyblock/items", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/4041265ae9b5e91206b5fce9987a64c3e7e8dc8c" ]
+      "sources" : [ "https://api.hypixel.net/v2/resources/skyblock/collections", "https://api.hypixel.net/v2/resources/skyblock/items", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/07304bb67c007b293b0ca19f872a7c564b16ace2" ]
     },
     "craft/MEDIUM_FISH_BOWL" : {
       "requirements" : [ {
@@ -8054,7 +8054,7 @@
     "craft/ROYAL_JELLY" : {
       "gate" : "none",
       "requirements" : [ ],
-      "sources" : [ "https://hypixelskyblock.minecraft.wiki/?title=Royal_Jelly", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/1074842d091d8dbaba5139e788322867056f5ed6", "https://api.hypixel.net/v2/resources/skyblock/collections" ]
+      "sources" : [ "https://hypixelskyblock.minecraft.wiki/?title=Royal_Jelly", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/92da469c544e96ccd9adb9bfa96491de2b623cc5", "https://api.hypixel.net/v2/resources/skyblock/collections" ]
     },
     "craft/RUBY_POWER_SCROLL" : {
       "requirements" : [ {
@@ -8560,7 +8560,7 @@
         "minimumTier" : 2,
         "type" : "collection"
       } ],
-      "sources" : [ "https://api.hypixel.net/v2/resources/skyblock/collections", "https://api.hypixel.net/v2/resources/skyblock/items", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/f47924abdb969287333f1198e84f57fb0e8692df" ]
+      "sources" : [ "https://api.hypixel.net/v2/resources/skyblock/collections", "https://api.hypixel.net/v2/resources/skyblock/items", "https://api.github.com/repos/NotEnoughUpdates/NotEnoughUpdates-REPO/git/blobs/a41d6ff79f52e9ee95d8cfa6ec3ddeae4201d3e1" ]
     },
     "craft/SMALL_FISH_BOWL" : {
       "requirements" : [ {
